@@ -1,0 +1,1 @@
+const a=require('../lib/auth.cjs');module.exports=(req,res)=>{a.noCache(res);if(req.method!=='POST')return res.status(405).end();res.setHeader('Set-Cookie',a.cookie('',0));return res.status(200).json({ok:true})};

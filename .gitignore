@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.vercel/
+node_modules/
+*.xlsx
+*.xlsb
+*.csv
+!public/municipios.csv
+*.tmp
+__pycache__/
