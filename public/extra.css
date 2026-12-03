@@ -152,3 +152,66 @@
 #app .brand b{font-size:19px;color:#292c35;letter-spacing:.1px}
 #app .brand .sub{font-size:11px;color:#687181}
 @media(max-width:850px){#app header{padding:10px 16px;gap:10px}#app .logo-wrap{flex-basis:48px;height:48px}#app .logo-rsi{width:48px;height:48px}#app .brand{padding-left:12px}#app .brand b{font-size:15px}#app .brand .sub{font-size:10px}}
+
+/* Previsão estendida: rota em primeiro plano e ajuda contextual. */
+#app .extended-tools{display:flex;justify-content:flex-end;margin:0 0 9px}
+#app .weather-help{display:inline-flex;align-items:center;gap:7px;border:1px solid #dce0e5;border-radius:10px;background:#ffffffc9;color:#515965;padding:8px 12px;font-weight:600;font-size:12px}
+#app .weather-help span{font-size:19px;line-height:1;color:#687181}
+#app .extended-grid .day{display:flex;flex-direction:column;min-width:0}
+#app .extended-route{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:12px}
+#app .route-chip{display:inline-flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;padding:7px 9px;border-radius:8px;font-weight:600;line-height:1.1}
+#app .route-chip b{font-size:19px;font-variant-numeric:tabular-nums}
+#app .route-known{background:#e7edf2;color:#3f5263}
+#app .route-exposed{background:#f4e8cb;color:#865a12}
+#app .route-unknown{background:#eceef1;color:#737b85}
+#app .extended-route small{font-size:11px;color:#687181}
+#app #weather-dialog{width:min(650px,calc(100% - 24px));max-height:85dvh;overflow:auto;padding:20px;border-radius:22px;border:1px solid #fff;background:linear-gradient(155deg,#fffffff5,#f0f3f7f2);color:#292c35;box-shadow:0 20px 80px #242c4940}
+#app #weather-dialog::backdrop{background:#29313b50;backdrop-filter:blur(5px)}
+#app #weather-dialog h2{font-size:20px;margin:0 0 14px}
+#app .weather-definitions dt{font-weight:700;margin:12px 0 4px}
+#app .weather-definitions dd{margin:0;color:#596472;font-size:14px;line-height:1.55}
+#app .mobile-filters{display:contents}
+#app .mobile-filters>summary{display:none}
+@media(min-width:851px){#app .mobile-filters:not([open])>.filters{display:grid}}
+@media(max-width:850px){
+#app{width:100%;max-width:100%;overflow-x:clip}
+#app header{display:grid;grid-template-columns:44px minmax(0,1fr) 40px auto;gap:8px;padding:10px 12px;align-items:center}
+#app .logo-wrap,#app .logo-rsi{width:44px;height:44px}
+#app .brand{padding-left:8px}
+#app .brand b{font-size:14px;line-height:1.2}
+#app .brand .sub{font-size:9px;line-height:1.3}
+#app .stamp{display:block;grid-row:2;grid-column:1/-1;text-align:left;margin:0;font-size:10px;line-height:1.4}
+#app .method-open{grid-row:1;grid-column:3;width:40px;height:40px}
+#app #logout{grid-row:1;grid-column:4;font-size:12px;padding:10px 8px;min-height:40px}
+#app nav{padding:0 8px;gap:0;overflow-x:auto;scrollbar-width:thin}
+#app nav button{padding:12px 10px;min-height:44px;font-size:13px}
+#app main{padding:10px 12px}
+#app .mobile-filters{display:block;position:sticky;top:0;z-index:1100;margin-bottom:12px;border:1px solid #fff;border-radius:14px;background:#f9fafbf5;box-shadow:0 5px 18px #34415218;backdrop-filter:blur(16px)}
+#app .mobile-filters>summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;padding:12px 14px;font-size:14px;font-weight:700;min-height:44px}
+#app .mobile-filters>summary::-webkit-details-marker{display:none}
+#app .mobile-filters[open]>summary span{transform:rotate(180deg)}
+#app .mobile-filters .filters{position:static;box-shadow:none;border:0;border-top:1px solid #e4e8ed;border-radius:0 0 14px 14px;margin:0;padding:10px;grid-template-columns:repeat(2,minmax(0,1fr));max-height:48dvh;overflow:auto;backdrop-filter:none;background:transparent}
+#app .mobile-filters:not([open])>.filters{display:none}
+#app .filters input,#app .filters select{font-size:16px;height:44px;padding:6px;min-width:0}
+#app .filters .btn{height:44px}
+#app .exec-kpis,#app .compact-page .grid,#app #method-content .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#app .exec-kpi,#app .compact-page .card{padding:12px}
+#app .exec-label,#app .compact-page .card .label{font-size:12px}
+#app .exec-kpi small,#app .compact-page .card .foot{font-size:11px}
+#app .exec-main,#app .exec-reading,#app .compact-page .section{grid-template-columns:minmax(0,1fr)}
+#app .exec-tablewrap,#app .tablewrap{overflow-x:auto;max-width:100%;overscroll-behavior-x:contain}
+#app .exec-table{min-width:570px}
+#app .compact-page .tablewrap table{min-width:max-content}
+#app .compact-page .weathergrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#app .compact-page .day{padding:12px;min-width:0}
+#app .compact-page .day .small{font-size:12px}
+#app .extended-grid .route-chip{flex:1 1 100%}
+#app .compact-page .risk-map{min-height:300px;height:48dvh}
+#app .panel>.field{display:flex;margin:0 0 8px;min-width:0}
+#app .panel>.field select{font-size:16px;min-height:44px}
+#app .toolbar input{font-size:16px;max-width:100%}
+#app .toolbar .btn,#app .exec-link,#app .weather-help{min-height:40px}
+#app .compact-page .note{font-size:12px}
+.login input{font-size:16px}
+}
+@media(max-width:350px){#app .compact-page .weathergrid{grid-template-columns:minmax(0,1fr)}}
