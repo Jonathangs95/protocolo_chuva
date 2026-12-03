@@ -1,1 +1,33 @@
 [hidden]{display:none!important}.login{min-height:100svh;background:#06121e url('/capa.webp') center center/cover no-repeat;display:flex;align-items:center;justify-content:flex-end;padding:clamp(24px,5vw,86px);position:relative}.login-box{z-index:1;width:min(390px,100%);padding:34px;border:1px solid #ffffff35;border-radius:20px;background:rgba(8,17,28,.88);box-shadow:0 25px 70px #0009;backdrop-filter:blur(16px);color:white}.login-brand{font-size:25px;font-weight:900;color:#ff3b34;letter-spacing:-1px}.login-brand span{font-size:14px;letter-spacing:0;color:#fff}.login .eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#fca5a5;margin:28px 0 8px}.login h1{font-size:28px;letter-spacing:-1px;margin:0}.login p{color:#c7d2dd;line-height:1.5}.login form{margin:26px 0 12px}.login label{display:block;font-weight:bold;font-size:12px;margin:14px 0 7px}.login input{width:100%;min-width:0;border:1px solid #ffffff35;background:#ffffff0f;border-radius:9px;padding:13px;color:white;font:inherit;outline:none}.login input:focus{border-color:#ff514a}.pw{display:flex;gap:6px}.pw button{border:0;border-radius:8px;background:#ffffff19;color:white;padding:0 10px;cursor:pointer}.enter{width:100%;padding:14px;background:#da291c;color:white;border:0;border-radius:9px;font-size:15px;font-weight:bold;margin-top:24px;cursor:pointer;display:flex;justify-content:space-between}.enter:disabled{opacity:.6}.login #error{color:#ffb4af;min-height:20px;font-size:12px}.login small{color:#adbac8}.risk-map{height: min(65vh,650px);min-height:400px;border-radius:12px;margin-top:14px;background:#e9edf1}.leaflet-popup-content .weathericon{width:25px;height:25px;vertical-align:middle}.risk-map+.small{margin-top:12px}.panel>.field{display:inline-flex;vertical-align:top;margin-right:12px;min-width:160px}#logout{white-space:nowrap}nav{overflow-x:auto;white-space:nowrap}@media(max-width:900px){.login{align-items:flex-end;justify-content:center;background-position:35% center;padding-top:42vh;padding-bottom:20px}.login-box{width:min(440px,100%);padding:24px}.login:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 20%,#07121c77 55%,#07121c)}.risk-map{min-height:350px}header{flex-wrap:wrap;gap:10px}}@media print{#logout{display:none}}
+
+/* Painel: superfícies foscas, filtros fixos e dimensões responsivas. */
+#app{min-width:0;background:radial-gradient(ellipse at 12% 5%,#f9e9e8 0,transparent 36%),radial-gradient(ellipse at 92% 34%,#e2e9f0 0,transparent 45%),#f0f2f5;color:#252a32}
+#app header{gap:18px;min-width:0;max-width:100%;flex-wrap:wrap}
+#app header .brand{min-width:0;overflow-wrap:anywhere}
+#app header .stamp{flex:0 1 auto;min-width:0;white-space:normal}
+#app nav{max-width:100%;min-width:0}
+#app main{width:100%;max-width:1560px;min-width:0;padding:24px clamp(12px,2vw,30px)}
+#app #content{min-width:0}
+#app .filters{position:sticky;top:10px;z-index:1100;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px 12px;align-items:end;background:rgba(249,250,252,.94);border:1px solid rgba(255,255,255,.96);border-radius:18px;padding:14px;box-shadow:0 8px 26px rgba(42,52,66,.13),inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(20px) saturate(125%);backdrop-filter:blur(20px) saturate(125%);margin-bottom:18px}
+#app .filters .field{min-width:0}
+#app .filters .field label{font-size:10px;letter-spacing:.35px;line-height:1.25}
+#app .filters select,#app .filters input{min-width:0;max-width:100%;height:39px;background:rgba(255,255,255,.84);border:1px solid #d9dfe7;border-radius:10px}
+#app .filters .btn{height:39px;border-radius:10px;justify-self:stretch}
+#app .hero{position:relative;min-width:0;width:100%;max-width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:19px 24px 19px 27px;margin-bottom:16px;background:linear-gradient(115deg,rgba(255,255,255,.98),rgba(250,244,244,.91));border:1px solid #fff;border-radius:20px;color:#282c34;box-shadow:0 5px 20px #2e33400c;overflow:hidden}
+#app .hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#da291c}
+#app .hero>div:first-child{flex:1 1 260px;min-width:0}
+#app .hero h1{font-size:clamp(19px,1.65vw,26px);letter-spacing:-.55px;line-height:1.2;margin:0 0 5px;overflow-wrap:anywhere}
+#app .hero p{font-size:13px;color:#586270;opacity:1;overflow-wrap:anywhere}
+#app .hero .big{flex:0 0 auto;max-width:100%;color:#c6251b;font-size:clamp(25px,3vw,43px);letter-spacing:-1.5px;white-space:normal;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#app .hero .big:empty{display:none}
+#app .grid,#app .weathergrid,#app .section{min-width:0}
+#app .section{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+#app .card,#app .panel,#app .day{min-width:0;border-radius:20px;border:1px solid rgba(255,255,255,.95);background:linear-gradient(155deg,rgba(255,255,255,.93),rgba(247,249,252,.78));box-shadow:0 5px 20px rgba(45,58,76,.07),inset 0 1px 0 rgba(255,255,255,.96);-webkit-backdrop-filter:blur(14px) saturate(115%);backdrop-filter:blur(14px) saturate(115%)}
+#app .card .num,#app .day .big{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#app .tablewrap{max-width:100%;min-width:0;overflow:auto}
+#app .risk-map{isolation:isolate;z-index:0;min-width:0;max-width:100%}
+#app .toolbar{flex-wrap:wrap}
+@media(max-width:1000px){#app .filters{grid-template-columns:repeat(auto-fit,minmax(135px,1fr));top:6px}}
+@media(max-width:850px){#app .section{grid-template-columns:minmax(0,1fr)}#app .hero{padding:16px 18px 16px 22px}#app .filters{max-height:43vh;overflow:auto}}
+@media(max-width:480px){#app .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#app .card{padding:13px}#app .card .num{font-size:26px}#app .filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:8px}#app .hero>div:first-child{flex-basis:100%}}
+@media print{#app .filters{display:none}#app .card,#app .panel,#app .day{box-shadow:none;background:white;backdrop-filter:none}#app{background:white}}
