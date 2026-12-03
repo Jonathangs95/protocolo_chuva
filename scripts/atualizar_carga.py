@@ -22,7 +22,7 @@ def build(clima,comerciais,rotas):
     if c.CHAVE_CLIMA.duplicated().any(): raise ValueError('Chaves climáticas duplicadas')
     for _,r in c.iterrows():
         i=ibge(r.CHAVE_CLIMA.split('_')[0]); d=data_iso(r.DATA)
-        cc.append([i,d,num(r.CHUVA),txt(r.FAIXA_CHUVA),num(r.PROB_CHUVA_MAX),num(r.PROB_CHUVA_MEDIA),num(r.PROB_CHUVA_MIN),num(r.HORAS_CHUVA),num(r.COD_CLIMA),txt(r.CONDICAO_CLIMA),txt(r.ICONE_CLIMA),num(r.SCORE_CHUVA),txt(r.DDD),txt(r.TIPO_CLIMA)])
+        cc.append([i,d,num(r.CHUVA),txt(r.FAIXA_CHUVA),num(r.PROB_CHUVA_MAX),num(r.PROB_CHUVA_MEDIA),num(r.PROB_CHUVA_MIN),num(r.HORAS_CHUVA),num(r.COD_CLIMA),txt(r.CONDICAO_CLIMA),txt(r.ICONE_CLIMA),num(r.SCORE_CHUVA),txt(r.DDD),txt(r.TIPO_CLIMA),num(r.get('VENTO_MAX'))])
     for _,r in s.iterrows():
         i=ibge(r.COD_MUNICIPIO); d=data_iso(r.DT); m[i]=[txt(r.NM_CIDADE).title(),txt(r.TERRITORIO) or '-']; ss.append([i,d,txt(r.NM_CANAL_VENDA_SUBGRUPO),txt(r.NM_INDICADOR_NEGOCIO),num(r.QT)])
     for _,r in b.iterrows():

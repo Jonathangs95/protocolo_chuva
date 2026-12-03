@@ -243,3 +243,13 @@
 #app .impact-note{font-size:11px;color:#687181;line-height:1.5;margin-top:10px}
 @media(max-width:1050px){#app .impact-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#app .impact-comparisons{grid-template-columns:minmax(0,1fr)}#app .impact-kpis .pdu-card{grid-column:1/-1}}
+
+/* Vento: informação complementar, sem mudança de severidade. */
+#app .wind-icon{display:inline-block;width:18px;height:18px;vertical-align:middle;color:#738695;flex-shrink:0}
+#app .wind-detail{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;padding:7px 9px;border-radius:9px;background:#e7edf288;color:#4b5b69;font-size:11px}
+#app .wind-detail b{margin-left:auto;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#app .exec-table{min-width:680px}
+#app .exec-table th:nth-child(n),#app .exec-table td:nth-child(n){text-align:center;vertical-align:middle}
+#app .exec-table td:nth-child(4),#app .exec-table td:nth-child(5){white-space:nowrap;font-variant-numeric:tabular-nums}
+#app .exec-table .wind-cell{white-space:nowrap;color:#4b5b69}
+@media(max-width:850px){#app .exec-table{min-width:680px}#app .wind-detail{padding:6px;gap:4px}#app .wind-detail b{font-size:12px}}
