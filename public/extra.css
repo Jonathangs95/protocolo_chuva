@@ -143,3 +143,12 @@
 #app #method-content p{line-height:1.5}
 @media(max-width:850px){#app .compact-page .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#app #method-content .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{#app .method-open{display:none}}
+
+/* Identidade RSI no cabeçalho, mantendo altura compacta. */
+#app header{padding:12px 30px;gap:18px;align-items:center}
+#app .logo-wrap{display:flex;align-items:center;justify-content:center;flex:0 0 60px;height:60px}
+#app .logo-rsi{display:block;width:60px;height:60px;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(0,0,0,.10))}
+#app .brand{display:flex;flex-direction:column;justify-content:center;min-width:0;padding-left:18px}
+#app .brand b{font-size:19px;color:#292c35;letter-spacing:.1px}
+#app .brand .sub{font-size:11px;color:#687181}
+@media(max-width:850px){#app header{padding:10px 16px;gap:10px}#app .logo-wrap{flex-basis:48px;height:48px}#app .logo-rsi{width:48px;height:48px}#app .brand{padding-left:12px}#app .brand b{font-size:15px}#app .brand .sub{font-size:10px}}
