@@ -217,3 +217,12 @@
 @media(max-width:350px){#app .compact-page .weathergrid{grid-template-columns:minmax(0,1fr)}}
 
 #app .exec-kpi .pdu-inline{display:inline-flex;align-items:center;gap:7px;vertical-align:middle;margin-left:5px;letter-spacing:0;max-width:100%}#app .pdu-divider{font-size:21px;font-weight:400;color:#c7cdd4}#app .pdu-value{display:inline-flex;flex-direction:column;gap:2px;line-height:1.1}#app .pdu-value small{font-size:10px;font-weight:600;color:#687181;white-space:nowrap}#app .pdu-value b{font-size:clamp(17px,1.4vw,23px);color:#292c35;font-weight:750}#app .exec-kpi:nth-child(-n+2)>strong{display:flex;align-items:center;flex-wrap:wrap;gap:2px}@media(max-width:850px){#app .pdu-value b{font-size:18px}}
+
+/* Volume e PDU: mesma hierarquia e alinhamento, sem texto aninhado. */
+#app .exec-kpi.pdu-card .pdu-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;align-items:stretch}
+#app .exec-kpi.pdu-card .pdu-pair>div{min-width:0}
+#app .exec-kpi.pdu-card .pdu-pair>div+div{border-left:1px solid #d7dbe0;padding-left:10px}
+#app .exec-kpi.pdu-card .exec-label{white-space:nowrap;font-size:11px;min-height:16px}
+#app .exec-kpi.pdu-card .pdu-pair strong{display:block;font-size:clamp(19px,1.7vw,29px);font-weight:800;line-height:1.12;margin:5px 0 8px;letter-spacing:-.7px;overflow-wrap:normal;white-space:nowrap;color:#252a32}
+@media(min-width:1101px){#app .exec-kpis{grid-template-columns:1.28fr 1.28fr repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){#app .exec-kpi.pdu-card{grid-column:1/-1}#app .exec-kpi.pdu-card .pdu-pair strong{font-size:29px}}
