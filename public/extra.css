@@ -78,3 +78,25 @@
 #app .exec-day .bar{height:6px;margin-bottom:5px}
 @media(max-width:1100px){#app .exec-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}#app .exec-main{grid-template-columns:minmax(0,1fr)}#app .exec-reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#app .exec-reading h2{grid-column:1/-1}}
 @media(max-width:560px){#app .exec-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}#app .exec-reading{grid-template-columns:minmax(0,1fr)}#app .exec-table{min-width:540px}}
+
+/* Refinamento exclusivo da visão executiva: vidro fosco e paleta institucional. */
+#app .exec-heading{padding:0 2px}
+#app .exec-heading p{font-size:12px;color:#59616c;font-weight:600}
+#app .exec-kpi{padding:12px 14px;border-radius:20px;background:linear-gradient(155deg,rgba(255,255,255,.93),rgba(247,249,252,.78));border:1px solid rgba(255,255,255,.95);box-shadow:0 5px 20px rgba(45,58,76,.07),inset 0 1px 0 rgba(255,255,255,.96);backdrop-filter:blur(14px) saturate(115%)}
+#app .exec-kpi:before{display:none}
+#app .exec-kpi:nth-child(4) strong{color:#ad751c}
+#app .exec-kpi:nth-child(5) strong{color:#b82a23}
+#app .exec .panel{border-radius:20px}
+#app .exec-panelhead h2,#app .exec-reading h2{color:#292c35}
+#app .exec-table{font-size:12px;min-width:570px;border-collapse:separate;border-spacing:0}
+#app .exec-table th{background:rgba(230,233,238,.65);color:#515965;font-size:11px;padding:9px 8px;text-align:left;border-bottom:1px solid #e2e6eb}
+#app .exec-table th:first-child{border-radius:9px 0 0 9px}
+#app .exec-table th:last-child{border-radius:0 9px 9px 0}
+#app .exec-table td{padding:9px 8px;text-align:left}
+#app .exec-table th:nth-child(5),#app .exec-table th:nth-child(6),#app .exec-table td:nth-child(5),#app .exec-table td:nth-child(6){text-align:right}
+#app .exec-table td:nth-child(3),#app .exec-table td:nth-child(4){white-space:nowrap;font-variant-numeric:tabular-nums}
+#app .exec-city{color:#292c35;font-size:12px;text-decoration:none}
+#app .exec-city:hover{text-decoration:underline;color:#da291c}
+#app .exec-insight b{color:#292c35}
+#app .exec-exposure{border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.52)}
+#app .exec-insight,#app .exec-day{border-radius:14px;background:rgba(255,255,255,.48);border-color:rgba(255,255,255,.9)}
