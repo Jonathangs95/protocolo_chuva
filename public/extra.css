@@ -256,3 +256,23 @@
 
 /* Alinhamento exclusivo dos nomes de cidades no ranking executivo. */
 #app .exec-table tbody td:first-child{text-align:left}
+
+/* Abertura cinematográfica, chuva em Canvas; isolada do dashboard. */
+#login.login{isolation:isolate;overflow:hidden;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);gap:clamp(24px,6vw,110px);align-items:center;padding:clamp(24px,6vw,100px);background:radial-gradient(ellipse at 12% 15%,#6b1c25 0,transparent 45%),linear-gradient(125deg,#101b29,#050b13 70%);}
+#login:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#060d17a0,#060d171a),url('/capa.webp') center/cover no-repeat;opacity:.37;filter:blur(5px)}
+#login-rain{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#login .login-intro{z-index:1;min-width:0;color:#fff;max-width:670px}
+#login .login-intro img{object-fit:contain;display:block;margin-bottom:30px;filter:drop-shadow(0 8px 28px #0008)}
+#login .login-title{font-size:clamp(40px,6.3vw,99px);font-weight:900;letter-spacing:-.065em;line-height:.95;color:#fff}
+#login .login-title em{display:block;color:#ff332a;font-style:normal;text-shadow:0 0 36px #e42b3535}
+#login .login-intro p{font-size:clamp(13px,1.35vw,19px);margin-top:20px;max-width:440px}
+#login .login-box{width:100%;max-width:400px;padding:30px;border-radius:26px;background:linear-gradient(145deg,#25303edb,#111923e8);border:1px solid #ffffff30;box-shadow:0 28px 90px #0007,inset 0 1px 0 #ffffff25;backdrop-filter:blur(22px);animation:login-appear .65s ease-out both}
+#login .login-brand{font-size:13px;color:#d5dee8;letter-spacing:1px}
+#login .login-brand span{color:#ff5d56;font-size:13px;letter-spacing:1px}
+#login .eyebrow{margin-top:22px}
+#login input{font-size:16px;min-height:46px}
+#login .enter{min-height:48px}
+#rain-toggle{position:absolute;z-index:3;bottom:16px;left:16px;border:1px solid #ffffff35;border-radius:50%;width:40px;height:40px;background:#101a28b0;color:#fff;font-size:16px;cursor:pointer}
+@keyframes login-appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){#login.login{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;gap:24px;padding:28px 18px 65px;min-height:100svh}#login .login-intro{text-align:center}#login .login-intro img{width:76px;height:76px;margin:0 auto 14px}#login .login-title{font-size:clamp(36px,10vw,62px)}#login .login-intro p{margin:12px auto 0;font-size:13px}#login .login-box{padding:23px;max-width:420px}#login .login-box form{margin-top:18px}#login .eyebrow{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){#login .login-box{animation:none}}
