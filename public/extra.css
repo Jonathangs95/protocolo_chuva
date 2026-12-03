@@ -253,3 +253,6 @@
 #app .exec-table td:nth-child(4),#app .exec-table td:nth-child(5){white-space:nowrap;font-variant-numeric:tabular-nums}
 #app .exec-table .wind-cell{white-space:nowrap;color:#4b5b69}
 @media(max-width:850px){#app .exec-table{min-width:680px}#app .wind-detail{padding:6px;gap:4px}#app .wind-detail b{font-size:12px}}
+
+/* Alinhamento exclusivo dos nomes de cidades no ranking executivo. */
+#app .exec-table tbody td:first-child{text-align:left}
