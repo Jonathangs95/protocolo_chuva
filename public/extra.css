@@ -100,3 +100,46 @@
 #app .exec-insight b{color:#292c35}
 #app .exec-exposure{border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.52)}
 #app .exec-insight,#app .exec-day{border-radius:14px;background:rgba(255,255,255,.48);border-color:rgba(255,255,255,.9)}
+
+/* Páginas analíticas: acabamento e densidade da visão executiva aprovada. */
+#app .compact-page .hero{background:none;box-shadow:none;border:0;border-radius:0;padding:0 2px;margin:0 0 12px;gap:8px 16px;overflow:visible}
+#app .compact-page .hero:before{display:none}
+#app .compact-page .hero h1{font-size:22px;color:#292c35;margin:0 0 4px;letter-spacing:-.5px}
+#app .compact-page .hero p{font-size:12px;color:#59616c}
+#app .compact-page .hero .big{font-size:30px;color:#292c35}
+#app .compact-page .grid{gap:9px;margin-bottom:12px}
+#app .compact-page .card{padding:12px 14px}
+#app .compact-page .card .label{font-size:11px}
+#app .compact-page .card .num{font-size:clamp(23px,2vw,34px);line-height:1.12;margin:5px 0}
+#app .compact-page .card .foot{font-size:11px}
+#app .compact-page .orange{color:#ad751c}
+#app .compact-page .red{color:#b82a23}
+#app .compact-page .panel{padding:13px 14px;margin-bottom:12px}
+#app .compact-page .panel h2{font-size:16px;color:#292c35}
+#app .compact-page .panel .desc{font-size:12px;margin-bottom:10px}
+#app .compact-page .section{gap:12px;margin-bottom:0}
+#app .compact-page .weathergrid{gap:9px;margin-bottom:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+#app .compact-page .day{padding:12px 14px}
+#app .compact-page .day .big{font-size:24px;margin:5px 0}
+#app .compact-page .day .small{font-size:11px;line-height:1.5}
+#app .compact-page .day svg{width:40px;height:40px}
+#app .compact-page .tablewrap{border-radius:9px}
+#app .compact-page table{border-collapse:separate;border-spacing:0}
+#app .compact-page th{background:#e9ecf0;color:#515965;font-size:11px;padding:9px 8px;text-align:left}
+#app .compact-page td{padding:9px 8px;text-align:left}
+#app .compact-page .tablewrap .weathericon{width:25px;height:25px}
+#app .compact-page .toolbar{margin-bottom:9px}
+#app .compact-page .br{margin:9px 0}
+#app .compact-page .risk-map{margin-top:8px;height:clamp(350px,58vh,620px)}
+#app .method-open{width:36px;height:36px;display:grid;place-items:center;background:rgba(255,255,255,.85);border:1px solid #dce0e5;border-radius:12px;color:#687181;flex-shrink:0}
+#app .method-open:hover,#app .method-open:focus-visible{color:#da291c;border-color:#da291c}
+#app #method-dialog{width:min(840px,calc(100% - 32px));max-height:85vh;padding:18px;border-radius:22px;border:1px solid #fff;background:linear-gradient(155deg,#fffffff5,#f0f3f7f2);color:#292c35;box-shadow:0 20px 80px #242c4940;overflow:auto;backdrop-filter:blur(20px)}
+#app #method-dialog::backdrop{background:#29313b50;backdrop-filter:blur(5px)}
+#app .method-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px;color:#687181;font-weight:bold}
+#app .method-close{border:1px solid #dce0e5;background:#fff;border-radius:10px;width:34px;height:34px;font-size:23px;color:#555}
+#app #method-content .hero{padding:12px 18px;background:#ffffffb0;margin-bottom:12px}
+#app #method-content .hero h1{font-size:20px}
+#app #method-content .panel{margin-bottom:12px}
+#app #method-content p{line-height:1.5}
+@media(max-width:850px){#app .compact-page .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#app #method-content .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{#app .method-open{display:none}}
