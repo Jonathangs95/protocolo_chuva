@@ -226,3 +226,20 @@
 #app .exec-kpi.pdu-card .pdu-pair strong{display:block;font-size:clamp(19px,1.7vw,29px);font-weight:800;line-height:1.12;margin:5px 0 8px;letter-spacing:-.7px;overflow-wrap:normal;white-space:nowrap;color:#252a32}
 @media(min-width:1101px){#app .exec-kpis{grid-template-columns:1.28fr 1.28fr repeat(4,minmax(0,1fr))}}
 @media(max-width:560px){#app .exec-kpi.pdu-card{grid-column:1/-1}#app .exec-kpi.pdu-card .pdu-pair strong{font-size:29px}}
+
+/* Inteligência comercial: mesma superfície fosca da visão executiva. */
+#app .impact-kpis{display:grid;grid-template-columns:1.35fr 1.35fr 1fr 1fr;gap:10px;margin-bottom:12px;min-width:0}
+#app .impact-kpis .pdu-card{grid-column:auto}
+#app .impact-comparisons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#app .impact-compare{border:1px solid #fff;background:#ffffff85;border-radius:15px;padding:14px;min-width:0}
+#app .impact-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+#app .impact-pair>div+div{border-left:1px solid #d9dde3;padding-left:10px}
+#app .impact-pair small,#app .impact-diff small{font-size:11px;color:#687181}
+#app .impact-pair strong{display:block;font-size:23px;margin-top:5px;font-variant-numeric:tabular-nums}
+#app .impact-diff{font-size:17px;font-weight:700}
+#app .impact-delta{font-weight:700;white-space:nowrap}
+#app .impact-down{color:#b82a23}
+#app .impact-up{color:#35705c}
+#app .impact-note{font-size:11px;color:#687181;line-height:1.5;margin-top:10px}
+@media(max-width:1050px){#app .impact-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#app .impact-comparisons{grid-template-columns:minmax(0,1fr)}#app .impact-kpis .pdu-card{grid-column:1/-1}}
