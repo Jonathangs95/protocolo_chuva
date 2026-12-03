@@ -215,3 +215,5 @@
 .login input{font-size:16px}
 }
 @media(max-width:350px){#app .compact-page .weathergrid{grid-template-columns:minmax(0,1fr)}}
+
+#app .exec-kpi .pdu-inline{display:inline-flex;align-items:center;gap:7px;vertical-align:middle;margin-left:5px;letter-spacing:0;max-width:100%}#app .pdu-divider{font-size:21px;font-weight:400;color:#c7cdd4}#app .pdu-value{display:inline-flex;flex-direction:column;gap:2px;line-height:1.1}#app .pdu-value small{font-size:10px;font-weight:600;color:#687181;white-space:nowrap}#app .pdu-value b{font-size:clamp(17px,1.4vw,23px);color:#292c35;font-weight:750}#app .exec-kpi:nth-child(-n+2)>strong{display:flex;align-items:center;flex-wrap:wrap;gap:2px}@media(max-width:850px){#app .pdu-value b{font-size:18px}}
