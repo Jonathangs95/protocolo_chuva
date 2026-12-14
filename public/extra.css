@@ -308,3 +308,11 @@
 #app .ext-alert{font-size:10px;line-height:12px;white-space:normal}
 @media(max-width:1250px){#app .aligned-extended{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:650px){#app .aligned-extended{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Navegação lateral municipal, sem ocupar uma linha acima dos cards */
+#app .ext-carousel{display:grid;grid-template-columns:28px minmax(0,1fr) 28px;gap:6px;align-items:center;margin:8px 0 12px}
+#app .ext-carousel .ext-arrow{width:28px;min-width:0;height:42px;padding:0;display:flex;align-items:center;justify-content:center;font-size:23px;line-height:1;border-radius:9px}
+#app .ext-carousel .ext-arrow:disabled{opacity:.35;cursor:default}
+#app .ext-carousel .aligned-extended{margin:0;min-width:0}
+#app .ext-head b{font-size:11px;white-space:nowrap}
+@media(max-width:650px){#app .ext-carousel{grid-template-columns:24px minmax(0,1fr) 24px;gap:4px}#app .ext-carousel .ext-arrow{width:24px}}
