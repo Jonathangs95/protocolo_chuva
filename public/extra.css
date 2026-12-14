@@ -298,3 +298,32 @@
 #app .timeline-pdu-heading{display:block;font-weight:700;margin-bottom:8px}
 #app .timeline-pdu .timeline-pair>div{grid-template-rows:16px 34px 17px 17px}
 @media(max-width:680px){#app .timeline-grid{grid-template-columns:1fr}#app .timeline-day{padding:12px}#app .timeline-nav{gap:6px}}
+
+/* Previsao estendida municipal: linhas consistentes e leitura responsiva */
+#app .extended-nav{margin:4px 0 14px;justify-content:center}
+#app .aligned-extended{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:9px;align-items:stretch}
+#app .aligned-extended .ext-day{display:grid;grid-template-rows:43px 30px 32px 22px 36px 47px 130px;gap:5px;padding:12px 9px;min-width:0;align-content:start}
+#app .ext-head{display:flex;align-items:center;justify-content:space-between;gap:3px;min-width:0}
+#app .ext-head>div{display:grid;gap:3px;min-width:0}
+#app .ext-head b{font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#app .ext-head small{font-size:10px;line-height:1.15;color:#687181}
+#app .ext-head .weathericon{width:30px;height:30px;flex:0 0 30px}
+#app .ext-cond{font-size:10px;line-height:15px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#app .ext-mm{font-weight:800;font-size:23px;line-height:32px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#app .ext-band .tag{display:block;width:100%;box-sizing:border-box;text-align:center}
+#app .ext-weather-meta{display:grid;grid-template-rows:16px 16px;gap:2px;min-width:0}
+#app .ext-weather-meta small{font-size:10px;white-space:nowrap}
+#app .aligned-extended .wind-detail{display:grid;grid-template-columns:19px minmax(0,1fr);grid-template-rows:16px 16px;gap:1px 4px;margin:0;padding:5px 6px;align-items:center}
+#app .aligned-extended .wind-detail .wind-icon{width:19px;height:19px;grid-row:1/3}
+#app .aligned-extended .wind-detail span{font-size:10px;white-space:nowrap}
+#app .aligned-extended .wind-detail b{font-size:12px;grid-column:2;margin:0;text-align:left;white-space:nowrap}
+#app .ext-pdu{border-top:1px solid #d6dbe1;padding-top:8px;min-width:0;display:grid;grid-template-rows:15px 78px 17px;gap:4px;text-align:center}
+#app .ext-pdu-title{font-size:10px;font-weight:700;white-space:nowrap}
+#app .ext-pdu-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+#app .ext-pdu-pair>div{display:grid;grid-template-rows:15px 29px 15px 15px;align-items:center;justify-items:center;min-width:0}
+#app .ext-pdu-pair>div+div{border-left:1px solid #d6dbe1}
+#app .ext-pdu-pair small{font-size:10px;white-space:nowrap}
+#app .ext-pdu-pair strong{font-size:22px;line-height:1;font-variant-numeric:tabular-nums}
+#app .ext-alert{font-size:10px;line-height:12px;white-space:normal}
+@media(max-width:1250px){#app .aligned-extended{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){#app .aligned-extended{grid-template-columns:repeat(2,minmax(0,1fr))}}
