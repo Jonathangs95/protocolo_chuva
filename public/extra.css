@@ -316,3 +316,6 @@
 #app .ext-carousel .aligned-extended{margin:0;min-width:0}
 #app .ext-head b{font-size:11px;white-space:nowrap}
 @media(max-width:650px){#app .ext-carousel{grid-template-columns:24px minmax(0,1fr) 24px;gap:4px}#app .ext-carousel .ext-arrow{width:24px}}
+
+/* Filtros contextuais: aproveitar uma linha quando houver espaço. */
+@media(min-width:1350px){#app .filters{grid-template-columns:repeat(var(--filter-count,10),minmax(0,1fr));gap:8px 10px}#app .filters .btn{min-width:0;padding-left:6px;padding-right:6px}}
