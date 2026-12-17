@@ -1,0 +1,23 @@
+/* Central de alertas meteorológicos — Visão Executiva */
+#app .pc-alerts-trigger{position:relative;flex-shrink:0;width:40px;height:40px;border:1px solid #dce0e5;border-radius:12px;background:#fff;color:#4b5b69;display:grid;place-items:center}
+#app .pc-alerts-trigger:hover,#app .pc-alerts-trigger:focus-visible{color:#da291c;border-color:#da291c}
+#app .pc-alerts-count{position:absolute;top:-5px;right:-5px;min-width:19px;height:19px;display:grid;place-items:center;background:#c72a24;color:white;border:2px solid white;border-radius:12px;font-size:10px;font-weight:700;padding:0 3px}
+#app .pc-alerts-pop{position:fixed;z-index:2000;width:min(410px,calc(100vw - 24px));max-height: min(72dvh,620px);display:flex;flex-direction:column;background:#fff;color:#292c35;border:1px solid #e0e5eb;border-radius:16px;box-shadow:0 16px 48px #22304430;overflow:hidden}
+#app .pc-alerts-head{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;padding:15px 16px;border-bottom:1px solid #e5e8ec}
+#app .pc-alerts-head h2{font-size:16px;margin:0 0 5px}
+#app .pc-alerts-head p,#app .pc-alerts-status{margin:0;color:#687181;font-size:12px;line-height:1.4}
+#app .pc-alerts-close{border:0;background:#f2f4f6;border-radius:8px;min-width:34px;height:34px;font-size:22px;color:#555}
+#app .pc-alerts-body{padding:12px;overflow:auto;overscroll-behavior:contain;min-height:0;display:grid;gap:10px}
+#app .pc-alerts-status{padding:10px 12px;background:#f4f5f7;border-radius:9px;overflow-wrap:anywhere}
+#app .pc-alerts-item{padding:12px;border:1px solid #e5e8ec;border-left:4px solid #d59b16;border-radius:10px;overflow-wrap:anywhere}
+#app .pc-alerts-item[data-priority="critica"]{border-left-color:#da291c}
+#app .pc-alerts-item[data-priority="alta"]{border-left-color:#eb6a26}
+#app .pc-alerts-item h3{font-size:14px;line-height:1.4;margin:6px 0}
+#app .pc-alerts-item p{font-size:12px;line-height:1.5;margin:4px 0;color:#47515e}
+#app .pc-alerts-item a{font-size:12px;display:inline-block;margin:5px 10px 0 0;color:#147eb3}
+#app .pc-alerts-level{font-size:10px;font-weight:700;color:#784b10;text-transform:uppercase;letter-spacing:.3px}
+#app .pc-alerts-item[data-priority="critica"] .pc-alerts-level{color:#b82319}
+#app .pc-alerts-item[data-priority="alta"] .pc-alerts-level{color:#b45420}
+#app .pc-alerts-footer{padding:12px 16px;border-top:1px solid #e5e8ec;color:#687181;font-size:11px;line-height:1.45}
+@media(max-width:850px){#app header.pc-alerts-exec .stamp{grid-column:1/4}#app .pc-alerts-trigger{grid-row:2;grid-column:4;justify-self:end}}
+@media print{#app .pc-alerts-trigger,#app .pc-alerts-pop{display:none!important}}

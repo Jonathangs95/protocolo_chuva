@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-16T23:37:00-03:00",
+  "status": "partial",
+  "coverage_note": "Boletim inicial: fontes oficiais consultadas; Open-Meteo indisponível nesta consulta. Acumulados regionais, não previsões por município.",
+  "alerts": [
+    {
+      "id": "dcsp-20261216-17-leste-central",
+      "revision": "1",
+      "title": "Chuva intensa — leste e centro paulista",
+      "regions": [
+        "Regiões de Campinas",
+        "Sorocaba",
+        "Itapeva",
+        "Vale do Paraíba"
+      ],
+      "priority": "critica",
+      "change": "Boletim inicial",
+      "start_at": "2026-12-16T00:00:00-03:00",
+      "end_at": "2026-12-17T23:59:00-03:00",
+      "rain": "50–100 mm no período total de 16–17/12 (estimativa regional)",
+      "wind": "Não quantificado no boletim regional",
+      "gusts": "Possíveis rajadas, sem velocidade regional informada",
+      "official_level": "Defesa Civil SP: risco de chuvas intensas; prioridade operacional não equivale a alerta vermelho",
+      "impact": "Priorizar revisão de exposição de deslocamentos e atividades externas.",
+      "sources": [
+        {
+          "label": "Defesa Civil SP",
+          "url": "https://www.defesacivil.sp.gov.br/sec_defesa_civil/noticias/release_16e17dez_chuvas"
+        }
+      ]
+    },
+    {
+      "id": "inmet-56710-20261217",
+      "revision": "1",
+      "title": "INMET — chuvas intensas",
+      "regions": [
+        "Campinas",
+        "Piracicaba",
+        "Bauru",
+        "Ribeirão Preto",
+        "Araçatuba",
+        "Marília",
+        "Araraquara",
+        "São José do Rio Preto",
+        "Presidente Prudente",
+        "Vale do Paraíba",
+        "Itapetininga (regiões)"
+      ],
+      "priority": "alta",
+      "change": "Boletim inicial",
+      "start_at": "2026-12-17T00:00:00-03:00",
+      "end_at": "2026-12-17T23:59:00-03:00",
+      "rain": "20–30 mm/h ou até 50 mm/dia (faixa do aviso)",
+      "wind": "40–60 km/h (ventos intensos no aviso; não especifica média ou rajada)",
+      "gusts": "Não especificadas separadamente",
+      "official_level": "Amarelo — perigo potencial",
+      "impact": "Verificar rotas e instalações expostas e consultar orientações locais.",
+      "sources": [
+        {
+          "label": "INMET — aviso 56710",
+          "url": "https://avisos.inmet.gov.br/56710"
+        }
+      ]
+    }
+  ]
+}
