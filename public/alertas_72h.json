@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T07:10:26-03:00",
+  "checked_at": "2026-12-17T10:10:56-03:00",
   "status": "partial",
-  "coverage_note": "Open-Meteo consultado diretamente: 18 pontos urbanos amostrais, 17/12 às 08h a 20/12 às 07h (72 intervalos horários). Máximo amostral de 8,0 mm/h e 21,1 mm em 24h móveis; não indica ausência de tempestades localizadas. Defesa Civil e INMET consultados; vigência oficial regional confirmada para 17 e 18/12, cobertura municipal completa e avisos oficiais após 18/12 não confirmados. O boletim estadual de 16–17/12 inclui chuva anterior à janela da consulta e não é diretamente comparável ao modelo pontual.",
+  "coverage_note": "Open-Meteo consultado diretamente: 17 pontos urbanos amostrais no interior de SP (um ponto em MG excluído), 17/12 às 11h a 20/12 às 10h, 72 intervalos horários. Máximos amostrais: 11,6 mm/h e 29,2 mm em 24h móveis, ambos na região de Avaré; não excluem temporais localizados. INMET: avisos regionais de 17, 18 e 19/12 confirmados; lista municipal completa, vigência de outros avisos e avisos para 20/12 não confirmados. Defesa Civil: boletim estadual de 16–17/12 preservado; painel estadual atualizado em 16/12 às 10h21, cobertura municipal atual incompleta. Acumulado estadual de dois dias inclui horas anteriores à consulta. Horário de atualização do modelo não informado pela API.",
   "alerts": [
     {
       "id": "dcsp-20261216-17-leste-central",
       "revision": "1",
       "title": "Chuva intensa — leste e centro paulista",
       "regions": [
-        "Regiões de Campinas",
-        "Sorocaba",
-        "Itapeva",
+        "Região de Campinas",
+        "Região de Sorocaba",
+        "Região de Itapeva",
         "Vale do Paraíba"
       ],
       "priority": "critica",
@@ -35,24 +35,24 @@
       "revision": "1",
       "title": "INMET — chuvas intensas",
       "regions": [
-        "Campinas",
-        "Piracicaba",
-        "Bauru",
-        "Ribeirão Preto",
-        "Araçatuba",
-        "Marília",
-        "Araraquara",
-        "São José do Rio Preto",
-        "Presidente Prudente",
-        "Vale do Paraíba",
-        "Itapetininga (regiões)"
+        "Região de Campinas",
+        "Região de Piracicaba",
+        "Região de Bauru",
+        "Região de Ribeirão Preto",
+        "Região de Araçatuba",
+        "Região de Marília",
+        "Região de Araraquara",
+        "Região de São José do Rio Preto",
+        "Região de Presidente Prudente",
+        "Vale do Paraíba Paulista",
+        "Região de Itapetininga"
       ],
       "priority": "alta",
       "change": "em acompanhamento",
       "start_at": "2026-12-17T00:00:00-03:00",
       "end_at": "2026-12-17T23:59:00-03:00",
       "rain": "20–30 mm/h ou até 50 mm/dia (faixa do aviso)",
-      "wind": "40–60 km/h (ventos intensos no aviso; não especifica média ou rajada)",
+      "wind": "Vento sustentado não informado; aviso cita ventos intensos de 40–60 km/h sem distinção",
       "gusts": "Não especificadas separadamente",
       "official_level": "Amarelo — perigo potencial",
       "impact": "Verificar rotas e instalações expostas e consultar orientações locais.",
@@ -83,11 +83,11 @@
         "Macro Metropolitana Paulista"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-18T00:00:00-03:00",
       "end_at": "2026-12-18T23:59:00-03:00",
       "rain": "20–30 mm/h ou até 50 mm em 24h (faixa do aviso, não estimativa pontual); possibilidade de granizo",
-      "wind": "Ventos intensos de 40–60 km/h no aviso, sem distinção sustentado/rajada",
+      "wind": "Vento sustentado não informado; aviso cita ventos intensos de 40–60 km/h sem distinção",
       "gusts": "Não especificadas separadamente no aviso",
       "official_level": "INMET amarelo — Perigo Potencial (aviso 56720)",
       "impact": "Revisar atividades externas e deslocamentos; acompanhar alertas locais e risco de granizo, queda de galhos e alagamentos.",
@@ -109,18 +109,57 @@
         "Bauru"
       ],
       "priority": "atencao",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-19T23:59:00-03:00",
-      "rain": "Acumulados diários: Itapetininga 12,3 mm (98%); Piracicaba 20,5 mm (88%); Sorocaba 11,5 mm (94%); Bauru 8,2 mm (86%). Probabilidades máximas horárias do dia.",
+      "rain": "Acumulados em 24h de 19/12: Itapetininga 12,3 mm (99%); Piracicaba 20,5 mm (92%); Sorocaba 11,5 mm (98%); Bauru 8,2 mm (94%). Probabilidades máximas horárias do dia.",
       "wind": "Máximas diárias de vento sustentado a 10 m: 19,5; 16,0; 11,8; 13,3 km/h, respectivamente",
       "gusts": "Itapetininga 50,0 km/h às 15h; Piracicaba 49,7 às 15h; Sorocaba 46,8 às 16h; Bauru 46,1 às 14h (picos horários)",
-      "official_level": "Estimativa independente do Open-Meteo; não é aviso oficial; nenhum aviso oficial para 19/12 confirmado nesta consulta",
+      "official_level": "Estimativa independente Open-Meteo, não é aviso oficial; INMET amarelo para 19/12 confirmado separadamente.",
       "impact": "Acompanhar oscilações nas rajadas e reavaliar atividades externas conforme avisos locais.",
       "sources": [
         {
           "label": "Open-Meteo — modelo de previsão",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.5886,-22.7253,-23.5015,-22.3145&longitude=-48.0483,-47.6492,-47.4526,-49.0587&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        },
+        {
+          "label": "INMET — aviso 56721 (contexto oficial regional)",
+          "url": "https://avisos.inmet.gov.br/56721"
+        }
+      ]
+    },
+    {
+      "id": "inmet-56721-20261219",
+      "revision": "1",
+      "title": "INMET — tempestades no sábado",
+      "regions": [
+        "Região de Campinas",
+        "Região de Piracicaba",
+        "Região de Bauru",
+        "Região de Ribeirão Preto",
+        "Região de Araçatuba",
+        "Região de Marília",
+        "Região de Araraquara",
+        "Região de São José do Rio Preto",
+        "Região de Presidente Prudente",
+        "Região de Assis",
+        "Região de Itapetininga",
+        "Vale do Paraíba Paulista",
+        "Macro Metropolitana Paulista"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-19T00:00:00-03:00",
+      "end_at": "2026-12-19T23:59:00-03:00",
+      "rain": "Faixa do aviso: 20–30 mm/h ou até 50 mm em 24h; possibilidade de granizo. Não são acumulados pontuais previstos; probabilidade não informada.",
+      "wind": "Vento sustentado não informado; aviso cita ventos intensos de 40–60 km/h sem distinção",
+      "gusts": "Não especificadas separadamente no aviso",
+      "official_level": "INMET amarelo — Perigo Potencial (aviso 56721)",
+      "impact": "Acompanhar avisos locais e reavaliar deslocamentos e atividades externas; risco de alagamentos, queda de galhos e granizo.",
+      "sources": [
+        {
+          "label": "INMET — aviso 56721",
+          "url": "https://avisos.inmet.gov.br/56721"
         }
       ]
     }
