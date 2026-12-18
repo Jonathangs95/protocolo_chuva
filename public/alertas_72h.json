@@ -1,151 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T18:11:38-03:00",
+  "checked_at": "2026-12-18T07:10:28-03:00",
   "status": "partial",
-  "coverage_note": "Comparação com 17/12 16h11. Open-Meteo consultado diretamente nos mesmos 22 polos amostrais (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí e São Carlos); 72 intervalos horários de 17/12 19h a 20/12 18h (hora final da precipitação), em horário local. Máximos amostrais agora em Sorocaba, 21,3 mm/1h e 49,8 mm/24h móveis; rajada máxima 48,6 km/h em Itapeva. Alterações pareadas: Sorocaba 18,2→44,0 mm em 24h de sábado (valor anterior pelo rótulo horário diário, diferença de 0,1 mm se alinhado ao dia civil); Presidente Prudente 40,2→17,3 mm/24h móveis; Piracicaba, Campinas, Registro e Jundiaí aumentaram acumulado móvel; redução de rajadas em Marília, Bauru e Presidente Prudente. Botucatu 19,0→10,0 mm em 24h de sábado. Classificação operacional estimada não equivale a nível oficial. Probabilidades máximas horárias, não probabilidade diária nem de temporal; horário de emissão do modelo não disponibilizado. INMET: API de ativos retornou 503; avisos 56710, 56729, 56720, 56721 e 56734 identificados em conteúdo oficial indexado, com 56734 sobreposto ao 56720 (mesma classificação, áreas interiores e data, diferença de 1 minuto no início); sem confirmação de substituição/cancelamento; mantidas referências anteriores. Aviso 56719 coincide com 56710 em período, critérios e áreas interiores; não duplicado. Domingo: mantido o registro provisório de tempestade, antes identificado em painel oficial indexado e republicações Ventusky e QWeather; ID e detalhes não confirmados diretamente. Não se confirma delimitação paulista de aviso laranja. Defesa Civil SP: painel de alertas retornou HTTP 000; conteúdo indexado desatualizado; boletim 16–17/12 confirmado e corrigida cobertura do Vale do Ribeira (constava na fonte original; não é expansão meteorológica nova). Cemaden publicou em 17/12 16h02 previsão para 18/12: risco hidrológico MODERADO na RGI de São José dos Campos por inundação do Rio Paraitinga, redução frente ao ALTO de 17/12; referem-se a dias distintos, não cancelamento de risco de hoje. Campinas não é mencionada no boletim de amanhã, sem inferência de ausência de risco. Datas sem horário explícito representadas por dia civil. Cobertura municipal/cancelamentos não verificáveis integralmente. Não se infere ausência de risco por falta de acesso.",
+  "coverage_note": "Comparação com 17/12 18h11. Open-Meteo consultado diretamente para os mesmos 22 polos amostrais: Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí e São Carlos; 72 intervalos de 18/12 08h a 21/12 07h (hora final de precipitação). Máximos amostrais 10,9 mm/1h em Ribeirão Preto e 28,1 mm/24h móveis em Sorocaba, rajada 60,1 km/h em São José do Rio Preto. Redução material de chuva em Sorocaba, Piracicaba, Registro e Jundiaí; Campinas pouco mudou. Rajadas aumentaram em Rio Preto e Marília; Ribeirão Preto domingo 22h entrou na janela de 72h, sem comparação pareada anterior para esse horário. Aumento de chuva em Ribeirão Preto (sábado 8,6→24 mm/24h) e Presidente Prudente 17,3→25,3 mm/24h móveis. A faixa de chuva hoje contabiliza apenas horas futuras 08h–24h, não comparável ao dia completo anterior. Fonte Open-Meteo sem horário de emissão explícito; probabilidades máximas horárias, não probabilidade diária de temporal. INMET: API ativa 503; confirmados em conteúdo oficial indexado 56720/56734/56748 (sobrepostos em 18/12), 56721/56742 (sobrepostos em 19/12) e 56736 em 20/12, que confirma o anterior registro provisório, sem mudança de critérios/áreas. 56748 lista subconjunto de áreas do aviso anterior; não se comprova substituição ou cancelamento, preservadas áreas anteriores válidas. Não confirmados novos avisos de 21/12 nem delimitação de eventual alerta laranja. Defesa Civil SP: painel municipal desatualizado, acesso incompleto; boletim 16–17/12 expirou, removido, sem confirmação de novo aviso municipal; não interpretar como ausência de risco. Cemaden: boletim de 18/12 publicado 17/12 16h02 mantém risco hidrológico moderado na RGI São José dos Campos por inundação do Rio Paraitinga. Expirados removidos por vigência, não por cancelamento. Datas sem horário específico representadas como dia civil; classificações operacionais não equivalem a níveis oficiais.",
   "alerts": [
-    {
-      "id": "dcsp-20261216-17-leste-central",
-      "revision": "2",
-      "title": "Chuva intensa — leste e centro paulista",
-      "regions": [
-        "Região de Campinas",
-        "Região de Sorocaba",
-        "Região de Itapeva",
-        "Vale do Paraíba",
-        "Vale do Ribeira"
-      ],
-      "priority": "critica",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-16T00:00:00-03:00",
-      "end_at": "2026-12-17T23:59:00-03:00",
-      "rain": "50–100 mm no período total de 16–17/12 (estimativa regional)",
-      "wind": "",
-      "gusts": "",
-      "official_level": "Defesa Civil SP: risco de chuvas intensas; prioridade operacional não equivale a alerta vermelho",
-      "impact": "Priorizar revisão de exposição de deslocamentos e atividades externas.",
-      "sources": [
-        {
-          "label": "Defesa Civil SP",
-          "url": "https://www.defesacivil.sp.gov.br/sec_defesa_civil/noticias/release_16e17dez_chuvas"
-        }
-      ]
-    },
-    {
-      "id": "inmet-56710-20261217",
-      "revision": "1",
-      "title": "INMET — chuvas intensas",
-      "regions": [
-        "Região de Campinas",
-        "Região de Piracicaba",
-        "Região de Bauru",
-        "Região de Ribeirão Preto",
-        "Região de Araçatuba",
-        "Região de Marília",
-        "Região de Araraquara",
-        "Região de São José do Rio Preto",
-        "Região de Presidente Prudente",
-        "Vale do Paraíba Paulista",
-        "Região de Itapetininga"
-      ],
-      "priority": "alta",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-17T00:00:00-03:00",
-      "end_at": "2026-12-17T23:59:00-03:00",
-      "rain": "20–30 mm/h ou até 50 mm/dia (faixa do aviso)",
-      "wind": "Ventos de 40–60 km/h (tipo não especificado no aviso)",
-      "gusts": "",
-      "official_level": "Amarelo — perigo potencial",
-      "impact": "Verificar rotas e instalações expostas e consultar orientações locais.",
-      "sources": [
-        {
-          "label": "INMET — aviso 56710",
-          "url": "https://avisos.inmet.gov.br/56710"
-        }
-      ]
-    },
-    {
-      "id": "cemaden-20261217-hidrologico-vale-paraiba",
-      "revision": "1",
-      "title": "Risco hidrológico alto — Vale do Paraíba",
-      "regions": [
-        "Região Geográfica Intermediária de São José dos Campos",
-        "Bacia do Rio Paraitinga (destaque)"
-      ],
-      "priority": "critica",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-17T00:00:00-03:00",
-      "end_at": "2026-12-17T23:59:00-03:00",
-      "rain": "Pancadas moderadas a fortes somadas à chuva recente; sem acumulado quantitativo no boletim.",
-      "wind": "",
-      "gusts": "",
-      "official_level": "Cemaden: previsão oficial de risco hidrológico ALTO e risco geológico MODERADO na RGI de São José dos Campos; não é alerta meteorológico vermelho.",
-      "impact": "Revisar trajetos sujeitos a inundações, enxurradas e encostas; seguir interdições e orientações oficiais.",
-      "sources": [
-        {
-          "label": "Cemaden — previsão geo-hidrológica, atualização 17/12 03h20",
-          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/17-12-2026-previsao-de-riscos-geo-hidrologicos-1/"
-        }
-      ]
-    },
-    {
-      "id": "cemaden-20261217-hidrologico-campinas",
-      "revision": "1",
-      "title": "Risco hidrológico moderado — Campinas",
-      "regions": [
-        "Região Geográfica Intermediária de Campinas"
-      ],
-      "priority": "alta",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-17T00:00:00-03:00",
-      "end_at": "2026-12-17T23:59:00-03:00",
-      "rain": "Pancadas isoladas moderadas a fortes e acumulados anteriores; sem quantitativo no boletim.",
-      "wind": "",
-      "gusts": "",
-      "official_level": "Cemaden: previsão oficial de risco hidrológico MODERADO; não é alerta meteorológico.",
-      "impact": "Verificar pontos de alagamento urbano e planejar alternativas de deslocamento.",
-      "sources": [
-        {
-          "label": "Cemaden — previsão geo-hidrológica, atualização 17/12 03h20",
-          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/17-12-2026-previsao-de-riscos-geo-hidrologicos-1/"
-        }
-      ]
-    },
-    {
-      "id": "inmet-56729-20261217",
-      "revision": "1",
-      "title": "INMET — tempestade com granizo",
-      "regions": [
-        "Região de Campinas",
-        "Região de Piracicaba",
-        "Região de Bauru",
-        "Região de Ribeirão Preto",
-        "Região de Araçatuba",
-        "Região de Marília",
-        "Região de Araraquara",
-        "Região de São José do Rio Preto",
-        "Região de Presidente Prudente",
-        "Região de Assis",
-        "Região de Itapetininga",
-        "Vale do Paraíba Paulista",
-        "Macro Metropolitana Paulista"
-      ],
-      "priority": "alta",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-17T00:01:00-03:00",
-      "end_at": "2026-12-17T23:59:00-03:00",
-      "rain": "20–30 mm/h ou até 50 mm/dia (faixa do aviso) e possibilidade de granizo.",
-      "wind": "Ventos de 40–60 km/h (tipo não especificado).",
-      "gusts": "",
-      "official_level": "INMET amarelo — Perigo Potencial, aviso 56729; recém-identificado nesta consulta, não necessariamente recém-emitido.",
-      "impact": "Acompanhar o risco de granizo, queda de galhos e alagamentos; revisar atividades externas e deslocamentos.",
-      "sources": [
-        {
-          "label": "INMET — aviso 56729",
-          "url": "https://avisos.inmet.gov.br/56729"
-        }
-      ]
-    },
     {
       "id": "inmet-56720-20261218",
       "revision": "1",
@@ -182,33 +40,10 @@
         {
           "label": "INMET — aviso sobreposto 56734 (18/12 00h01–23h59)",
           "url": "https://avisos.inmet.gov.br/56734"
-        }
-      ]
-    },
-    {
-      "id": "openmeteo-20261218-19-presidente-prudente",
-      "revision": "2",
-      "title": "Redução de chuva — Presidente Prudente",
-      "regions": [
-        "Presidente Prudente"
-      ],
-      "priority": "atencao",
-      "change": "reduzido",
-      "start_at": "2026-12-18T00:00:00-03:00",
-      "end_at": "2026-12-19T15:00:00-03:00",
-      "rain": "18/12: 12,3 mm em 24h (antes 35,3); 4,2 mm na hora encerrada às 17h (antes 15,6); máximo móvel de 17,3 mm/24h de 18/12 15h a 19/12 15h (antes 40,2); probabilidade horária máxima em 18/12 de 93%.",
-      "wind": "18/12: máxima sustentada 12,8 km/h às 19h.",
-      "gusts": "18/12: 36,7 km/h às 17h (antes 47,9); 19/12: 44,6 km/h às 14h.",
-      "official_level": "Estimativa Open-Meteo, redução material; INMET amarelo regional permanece.",
-      "impact": "Manter acompanhamento de áreas alagáveis; a revisão do modelo não cancela avisos oficiais.",
-      "sources": [
-        {
-          "label": "Open-Meteo — consulta 17/12 18h",
-          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.1207&longitude=-51.3925&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         },
         {
-          "label": "INMET aviso 56720",
-          "url": "https://avisos.inmet.gov.br/56720"
+          "label": "INMET aviso sobreposto 56748 (subconjunto de áreas)",
+          "url": "https://avisos.inmet.gov.br/56748"
         }
       ]
     },
@@ -221,7 +56,7 @@
         "Bacia do Rio Paraitinga (destaque)"
       ],
       "priority": "alta",
-      "change": "reduzido",
+      "change": "em acompanhamento",
       "start_at": "2026-12-18T00:00:00-03:00",
       "end_at": "2026-12-18T23:59:00-03:00",
       "rain": "Risco associado a inundação do Rio Paraitinga; acumulado não quantificado pelo boletim.",
@@ -237,56 +72,83 @@
       ]
     },
     {
+      "id": "openmeteo-20261218-19-presidente-prudente",
+      "revision": "3",
+      "title": "Aumento de acumulado — Presidente Prudente",
+      "regions": [
+        "Presidente Prudente"
+      ],
+      "priority": "atencao",
+      "change": "agravado",
+      "start_at": "2026-12-18T07:00:00-03:00",
+      "end_at": "2026-12-19T17:00:00-03:00",
+      "rain": "18/12 07h–24h: 11,4 mm (restante do dia), pico 7,8 mm/1h até 18h; 19/12: 15,4 mm/24h, 85% máximo horário; máximo de 25,3 mm/24h móveis entre 18/12 17h e 19/12 17h (antes 17,3).",
+      "wind": "19/12: máxima sustentada 14,3 km/h às 13h.",
+      "gusts": "19/12: 47,9 km/h às 13h (antes 44,6).",
+      "official_level": "Estimativa Open-Meteo, redução material; INMET amarelo regional permanece.",
+      "impact": "Manter acompanhamento de áreas alagáveis; a revisão do modelo não cancela avisos oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 18/12 07h",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.1207&longitude=-51.3925&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        },
+        {
+          "label": "INMET aviso 56721",
+          "url": "https://avisos.inmet.gov.br/56721"
+        }
+      ]
+    },
+    {
       "id": "openmeteo-20261219-acumulados-campinas-registro-jundiai",
-      "revision": "1",
-      "title": "Aumento de chuva — Campinas, Registro e Jundiaí",
+      "revision": "2",
+      "title": "Redução de chuva — Registro e Jundiaí",
       "regions": [
         "Campinas",
         "Registro",
         "Jundiaí"
       ],
       "priority": "atencao",
-      "change": "agravado",
-      "start_at": "2026-12-18T17:00:00-03:00",
+      "change": "reduzido",
+      "start_at": "2026-12-18T16:00:00-03:00",
       "end_at": "2026-12-19T21:00:00-03:00",
-      "rain": "Máximos móveis de 24h: Campinas 26,5 mm (antes 18,9), 18/12 20h–19/12 20h; Registro 23,8 mm (antes 10,2), 18/12 17h–19/12 17h; Jundiaí 20,6 mm (antes 12,9), 18/12 21h–19/12 21h. Picos horários no sábado: Campinas 8,1 mm até 18h, Registro 13,1 até 16h e Jundiaí 8,1 até 18h; probabilidades máximas horárias do sábado 94%, 88% e 98%, respectivamente.",
-      "wind": "Máximas sustentadas em 19/12: Campinas 13,2 km/h às 10h; Registro 8,1 às 07h; Jundiaí 17,1 às 14h.",
-      "gusts": "19/12: Campinas 38,5 km/h às 14h; Registro 23,0 às 14h; Jundiaí 43,9 às 14h.",
-      "official_level": "Estimativa Open-Meteo; aumento material de acumulados, sem equiparação a aviso oficial.",
+      "rain": "Máximos móveis em 24h: Campinas 24,5 mm (antes 26,5), 18/12 21h–19/12 21h; Registro 12,3 mm (antes 23,8), 18/12 16h–19/12 16h; Jundiaí 12,3 mm (antes 20,6), 18/12 21h–19/12 21h. Probabilidades horárias máximas 19/12: 98%, 91%, 98%, respectivamente.",
+      "wind": "19/12 máximas sustentadas: Campinas 17,7 km/h às 17h; Registro 18,6 às 15h; Jundiaí 16,3 às 17h.",
+      "gusts": "19/12: Campinas 42,8 km/h às 18h; Registro 40,0 às 16h (antes 23,0); Jundiaí 37,4 às 10h.",
+      "official_level": "Estimativa Open-Meteo: redução de acumulados em Registro/Jundiaí; aumento de rajadas em Registro.",
       "impact": "Acompanhar pontos alagáveis e atividades externas na tarde de sábado.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 17/12 18h",
+          "label": "Open-Meteo — consulta 18/12 07h",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.9056,-24.4878,-23.1857&longitude=-47.0608,-47.8436,-46.8978&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     },
     {
       "id": "openmeteo-20261219-rajadas-interior",
-      "revision": "3",
-      "title": "Chuva intensifica em Sorocaba e Piracicaba",
+      "revision": "4",
+      "title": "Redução de chuva — Sorocaba e Piracicaba",
       "regions": [
         "Itapetininga",
         "Piracicaba",
         "Sorocaba",
         "Bauru"
       ],
-      "priority": "alta",
-      "change": "agravado",
+      "priority": "atencao",
+      "change": "reduzido",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-19T23:59:00-03:00",
-      "rain": "19/12, acumulados em 24h: Sorocaba 44,0 mm (antes 18,2), prob. horária máxima 100%; pico de 21,3 mm na hora até 18h (antes 10,0); 49,8 mm/24h móveis de 18/12 19h a 19/12 19h. Piracicaba 20,5 mm (antes 15,2), 96%, pico 10,9 mm/1h até 17h e 27,8 mm/24h móveis na mesma janela. Itapetininga 8,3 mm (antes 12,5), 100%; Bauru 14,7 mm (antes 18,0), 90%.",
-      "wind": "Máximas sustentadas em 19/12: Sorocaba 13,7 km/h às 12h; Piracicaba 13,7 às 12h; Itapetininga 18,6 às 16h; Bauru 14,8 às 17h.",
-      "gusts": "19/12: Sorocaba 39,6 km/h às 12h; Piracicaba 36,7 às 13h; Itapetininga 38,5 às 12h; Bauru 40,3 às 15h (antes 49,3).",
-      "official_level": "Estimativa Open-Meteo: prioridade alta para Sorocaba (pico horário na faixa quantitativa do aviso amarelo, não emissão de alerta); atenção nos demais pontos. INMET amarelo regional separado.",
-      "impact": "Revisar exposição a alagamentos e atividades externas especialmente em Sorocaba no sábado à tarde.",
+      "rain": "19/12: Sorocaba 21,6 mm/24h (antes 44,0), 98% máx. horária, 9,9 mm/1h até 16h (antes 21,3 até 18h); 28,1 mm/24h móveis entre 18/12 19h e 19/12 19h (antes 49,8). Piracicaba 13,2 mm/24h, 92%, 8,5 mm/1h até 17h, 15,4 mm/24h móveis na mesma janela (antes 27,8). Itapetininga 10,6 mm/24h (100%); Bauru 13,8 mm/24h (94%).",
+      "wind": "19/12 máximas sustentadas: Sorocaba 12,7 km/h às 13h; Piracicaba 13,8 às 07h; Itapetininga 13,3 às 16h; Bauru 15,7 às 16h.",
+      "gusts": "19/12: Sorocaba 37,4 km/h às 14h; Piracicaba 40,0 às 17h; Itapetininga 40,3 às 15h; Bauru 45,4 às 15h.",
+      "official_level": "Estimativa Open-Meteo; INMET amarelo regional permanece.",
+      "impact": "Manter atenção a alagamentos e atividades externas, mesmo com redução da previsão de chuva.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 17/12 18h",
+          "label": "Open-Meteo — consulta 18/12 07h",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.5886,-22.7253,-23.5015,-22.3145&longitude=-48.0483,-47.6492,-47.4526,-49.0587&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         },
         {
-          "label": "INMET — aviso 56721",
+          "label": "INMET aviso 56721",
           "url": "https://avisos.inmet.gov.br/56721"
         }
       ]
@@ -323,40 +185,76 @@
         {
           "label": "INMET — aviso 56721",
           "url": "https://avisos.inmet.gov.br/56721"
+        },
+        {
+          "label": "INMET aviso sobreposto 56742",
+          "url": "https://avisos.inmet.gov.br/56742"
         }
       ]
     },
     {
       "id": "openmeteo-20261219-rajadas-marilia",
-      "revision": "2",
-      "title": "Rajadas de sábado — Marília",
+      "revision": "3",
+      "title": "Rajadas aumentam — Marília",
       "regions": [
         "Marília"
       ],
-      "priority": "atencao",
-      "change": "reduzido",
+      "priority": "alta",
+      "change": "agravado",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-19T23:59:00-03:00",
-      "rain": "19/12: 7,6 mm/24h, probabilidade horária máxima 89%.",
-      "wind": "Máxima sustentada 15,8 km/h às 15h.",
-      "gusts": "44,6 km/h às 16h (antes 50,8 às 17h).",
-      "official_level": "Estimativa Open-Meteo; redução de rajadas; aviso amarelo regional permanece.",
+      "rain": "19/12: 12,3 mm/24h, probabilidade horária máxima 98%; 8,1 mm/1h até 15h.",
+      "wind": "Máxima sustentada de 23,6 km/h às 15h.",
+      "gusts": "54,7 km/h às 15h (antes 44,6 às 16h).",
+      "official_level": "Estimativa Open-Meteo; alerta amarelo regional permanece, prioridade operacional alta por rajadas.",
       "impact": "Acompanhar atividades externas expostas ao vento.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 17/12 18h",
+          "label": "Open-Meteo — consulta 18/12 07h",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.2171&longitude=-49.9501&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         },
         {
-          "label": "INMET — aviso 56721",
+          "label": "INMET aviso 56721",
           "url": "https://avisos.inmet.gov.br/56721"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261219-20-rajadas-rio-preto-ribeirao",
+      "revision": "1",
+      "title": "Rajadas elevadas — Rio Preto e Ribeirão Preto",
+      "regions": [
+        "São José do Rio Preto",
+        "Ribeirão Preto"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-19T00:00:00-03:00",
+      "end_at": "2026-12-20T23:59:00-03:00",
+      "rain": "São José do Rio Preto: 19/12 6,3 mm/24h (65% máx. horária); 20/12 6,9 mm/24h (69%). Ribeirão Preto: 19/12 24,0 mm/24h (antes 8,6), 67%, pico 10,9 mm/1h até 19h; 20/12 7,8 mm/24h (70%).",
+      "wind": "Rio Preto: 27,7 km/h às 17h de 19/12, 24,0 km/h às 21h de 20/12; Ribeirão Preto: 15,8 km/h às 18h de 19/12, 12,8 km/h às 21h de 20/12 (máximas sustentadas diárias).",
+      "gusts": "Rio Preto: 60,1 km/h às 18h de sábado (antes máximo 38,9 km/h na janela anterior), 52,2 km/h às 21h de domingo. Ribeirão Preto: 57,2 km/h às 22h de domingo, horário recém-incluído no horizonte.",
+      "official_level": "Estimativa Open-Meteo, prioridade alta por rajadas (não equivale a alerta laranja). INMET amarelo regional em ambos os dias.",
+      "impact": "Revisar atividades externas próximas a estruturas, árvores e redes elétricas, acompanhar avisos locais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 18/12 07h",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.8113,-21.1775&longitude=-49.3758,-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        },
+        {
+          "label": "INMET aviso 56721",
+          "url": "https://avisos.inmet.gov.br/56721"
+        },
+        {
+          "label": "INMET aviso 56736",
+          "url": "https://avisos.inmet.gov.br/56736"
         }
       ]
     },
     {
       "id": "inmet-20261220-tempestade-interior",
       "revision": "1",
-      "title": "Tempestade no domingo — confirmação parcial",
+      "title": "INMET — tempestades no domingo",
       "regions": [
         "Região de Campinas",
         "Região de Piracicaba",
@@ -376,15 +274,15 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-20T00:01:00-03:00",
       "end_at": "2026-12-20T23:59:00-03:00",
-      "rain": "20–30 mm/h ou até 50 mm/dia (faixas do aviso republicado); possibilidade de granizo.",
+      "rain": "20–30 mm/h ou até 50 mm/dia (faixa do aviso); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não especificado).",
       "gusts": "",
-      "official_level": "Aviso INMET de tempestade, perigo potencial (amarelo), conforme republicações; consulta direta do detalhamento indisponível. Vigência integral excede o horizonte de 72h.",
+      "official_level": "INMET amarelo — Perigo Potencial (aviso 56736 confirmado por conteúdo oficial indexado).",
       "impact": "Planejar alternativas para deslocamentos e atividades externas; confirmar vigência no portal oficial.",
       "sources": [
         {
-          "label": "INMET — painel oficial (aviso de domingo listado; detalhamento indisponível)",
-          "url": "https://avisos.inmet.gov.br/"
+          "label": "INMET aviso 56736",
+          "url": "https://avisos.inmet.gov.br/56736"
         }
       ]
     }
