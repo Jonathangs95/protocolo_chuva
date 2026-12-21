@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T07:09:36-03:00",
+  "checked_at": "2026-12-21T10:10:57-03:00",
   "status": "partial",
-  "coverage_note": "Comparação com boletim comum 20/12 17h37, incorporando monitoramento do fim de semana e dias úteis. Open-Meteo consulta direta 21/12 07h09 dos mesmos 22 pontos amostrais (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí e São Carlos). 72 intervalos horários com rótulos finais 21/12 08h–24/12 07h; segunda remanescente 07h–24h, quinta 00h–07h. Máximos amostrais: 1,6 mm/1h Marília em 22/12 até 16h; 2,9 mm/24h móveis Marília 21/12 17h–22/12 17h; rajada 42,8 km/h Registro, modelada até 24h de 22/12; demais pontos abaixo de 40 km/h. Campinas máx. 0,5 mm/24h móveis 21/12 13h–22/12 13h, Sorocaba 0,9 mm/24h 21/12 13h–22/12 13h, São José dos Campos 2,3 mm/24h 21/12 15h–22/12 15h. Sem intensidade comparável às faixas de aviso amarelo nos pontos amostrais; não significa ausência de risco regional. Probabilidade máxima horária; emissão do modelo não informada. INMET API 503, busca indexada não confirma novo aviso para 21–24/12; avisos amarelos 20/12 expiraram por vigência, sem cancelamento antecipado confirmado. Defesa Civil SP painel direto timeout, indexado com previsão da capital e avisos antigos, sem confirmação de alertas locais vigentes; não extrapolado ao interior. Release 18/12 sobre 19–20/12 encerrou período previsto. Cemaden boletim 21/12 03h36 restringe destaque hidrológico moderado em SP à Região Geográfica Intermediária de São Paulo; Sorocaba e São José dos Campos não constam do cenário de hoje, redução de abrangência em relação ao boletim anterior, não declaração de fim de impactos ou cancelamento de alerta. Mantida atenção na RGI São Paulo sem inferir municípios individuais. Cobertura parcial não implica ausência de risco. Prioridades operacionais não equivalem a classificação oficial.",
+  "coverage_note": "Comparado ao boletim comum de 21/12 07h09. Consulta Open-Meteo direta às 10h09 dos 22 pontos amostrais: Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí e São Carlos. 72 intervalos horários (rótulos finais 21/12 11h–24/12 10h). Maior 24h móvel 6,1 mm em São José dos Campos 21/12 16h–22/12 16h (ante 2,3 mm/24h); maiores picos 2,8 mm/1h em São José dos Campos até 22/12 14h e Registro até 23/12 00h; rajada máxima 38,5 km/h Itapeva 23/12 12h, ante 42,8 km/h em Registro na consulta anterior. Campinas 0,6 mm/24h 21/12 17h–22/12 17h; Avaré 3,9 mm/24h 21/12 15h–22/12 15h; nenhuma amostra com intensidade comparável ao aviso amarelo, sem extrapolar a cobertura. INMET busca indexada recuperou aviso 56774 (tempestade, amarelo) vigente 21/12 00h–23h59, ausente na referência comum; nova confirmação, não inferida como nova emissão às 10h. Lista oficial de áreas afetadas acessível na indexação; lista municipal integral/API de ativos e página direta indisponíveis (503/JS), impossibilidade de confirmar eventual cancelamento posterior ou outros avisos. Aviso 56780 anterior expirado 20/12 23h59. Defesa Civil SP previsão direta Campinas atualizada 21/12 09h17: 2 mm/dia 21/12 (pancadas tarde/noite, ventos 5 km/h), 1 mm/dia 22/12 (pancadas noite, ventos 6 km/h), 0 mm/dia 23/12; mapa com erro e rota de alertas timeout, sem confirmação de alertas municipais. Cemaden 21/12 03h36 mantém cenário moderado na RGI São Paulo; nenhuma mudança confirmada desde boletim das 07h09. Previsão pontual de baixo volume não invalida aviso regional de tempestades isoladas; cobertura parcial não equivale à ausência de risco. Prioridades operacionais não equivalem a classificação oficial. Horários locais; modelo não informa emissão.",
   "alerts": [
     {
       "id": "openmeteo-20261218-19-assis-botucatu-acumulados",
@@ -16,19 +16,15 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-18T17:00:00-03:00",
       "end_at": "2026-12-21T23:59:00-03:00",
-      "rain": "21/12 07h–24h: Assis 1,1 mm/17h (53% máx. horária), pico 0,4 mm/1h até 17h; Botucatu 0,6 mm/17h (82%), pico 0,3 mm/1h até 17h. Janela parcial não comparável ao dia inteiro anterior.",
-      "wind": "Máximas sustentadas: Assis 9,4 km/h às 23h; Botucatu 9,0 km/h às 13h.",
-      "gusts": "Máximas: Assis 23,8 km/h às 12h; Botucatu 27,7 km/h às 11h.",
+      "rain": "21/12 10h–24h: Assis 0,8 mm/14h (57% prob. máx. horária), Botucatu 1,9 mm/14h (90%).",
+      "wind": "Máximas sustentadas: Assis 9,8 km/h às 23h; Botucatu 10,1 km/h às 17h.",
+      "gusts": "Máximas: Assis 27,7 km/h às 12h; Botucatu 27,4 km/h às 14h.",
       "official_level": "Estimativa Open-Meteo; baixa precipitação restante, sem mudança material.",
       "impact": "Acompanhar pontos alagáveis e atividades externas.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 21/12 07h09",
+          "label": "Open-Meteo — consulta 21/12 10h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.6617,-22.8858&longitude=-50.4122,-48.445&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
-        },
-        {
-          "label": "INMET aviso 56721",
-          "url": "https://avisos.inmet.gov.br/56721"
         }
       ]
     },
@@ -44,23 +40,15 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-22T23:59:00-03:00",
-      "rain": "21/12 07h–24h: Rio Preto 0,1 mm/17h (29% máx. horária), Ribeirão Preto 0,0 mm/17h (47%); 22/12 Rio Preto 0,0 mm/24h (37%), Ribeirão Preto 0,1 mm/24h (33%). Picos de 20/12 já transcorreram; sem alteração material para 22/12.",
-      "wind": "21/12 máximas sustentadas: Rio Preto 9,5 km/h até 24h, Ribeirão Preto 6,9 km/h às 23h; 22/12 Rio Preto 9,9 km/h às 22h e Ribeirão Preto 10,0 km/h às 17h.",
-      "gusts": "21/12 Rio Preto 20,5 km/h às 14h, Ribeirão Preto 19,8 às 13h; 22/12 Rio Preto 24,5 às 11h, Ribeirão Preto 24,8 às 18h.",
+      "rain": "21/12 10h–24h: Rio Preto 1,3 mm/14h (25% prob. máx. horária), Ribeirão Preto 0,0 mm/14h (37%); 22/12 Rio Preto 0,7 mm/24h (35%), Ribeirão Preto 0,4 mm/24h (33%).",
+      "wind": "21/12 máximas sustentadas: Rio Preto 9,4 km/h até 24h, Ribeirão Preto 8,7 km/h às 23h; 22/12 Rio Preto 10,9 km/h às 01h e Ribeirão Preto 10,6 km/h às 18h.",
+      "gusts": "21/12 Rio Preto 20,9 km/h às 13h, Ribeirão Preto 23,0 km/h às 13h; 22/12 Rio Preto 28,8 km/h às 11h, Ribeirão Preto 32,0 km/h às 18h.",
       "official_level": "Estimativa Open-Meteo; baixa precipitação, sem alteração material.",
       "impact": "Priorizar áreas alagáveis e estruturas expostas no início da noite.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 21/12 07h09",
+          "label": "Open-Meteo — consulta 21/12 10h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.8113,-21.1775&longitude=-49.3758,-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
-        },
-        {
-          "label": "INMET aviso 56721",
-          "url": "https://avisos.inmet.gov.br/56721"
-        },
-        {
-          "label": "INMET aviso 56736",
-          "url": "https://avisos.inmet.gov.br/56736"
         }
       ]
     },
@@ -84,6 +72,44 @@
         {
           "label": "Cemaden — atualização 21/12 03h36",
           "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/21-12-2026-previsao-de-riscos-geo-hidrologicos-1/"
+        }
+      ]
+    },
+    {
+      "id": "inmet-56774-tempestade-sp-interior",
+      "revision": "1",
+      "title": "Tempestade — aviso amarelo INMET",
+      "regions": [
+        "Região de Campinas",
+        "Região de Piracicaba",
+        "Região de São José do Rio Preto",
+        "Região de Ribeirão Preto",
+        "Região de Araraquara",
+        "Região de Araçatuba",
+        "Vale do Paraíba Paulista",
+        "Macro Metropolitana Paulista"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-21T00:00:00-03:00",
+      "end_at": "2026-12-21T23:59:00-03:00",
+      "rain": "20–30 mm em 1h ou até 50 mm/dia, conforme aviso regional; possibilidade de granizo. Não representa acumulado por município.",
+      "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
+      "gusts": "",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 56774; vigência indicada pela fonte indexada, nova confirmação nesta consulta, não uma nova emissão confirmada; API/página direta indisponíveis para eventual cancelamento.",
+      "impact": "Possibilidade de alagamentos pontuais, queda de galhos, interrupções elétricas e impactos em deslocamentos e instalações expostas; acompanhar avisos locais.",
+      "sources": [
+        {
+          "label": "INMET aviso 56774 — início 21/12 00h; consultado 21/12 10h09",
+          "url": "https://avisos.inmet.gov.br/56774"
+        },
+        {
+          "label": "Open-Meteo — consulta 21/12 10h09 (previsão pontual, divergente do potencial regional)",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.9056,-23.2237&longitude=-47.0608,-45.9009&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        },
+        {
+          "label": "Defesa Civil SP — previsão Campinas 21/12 09h17",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp?previsao=4456"
         }
       ]
     }
