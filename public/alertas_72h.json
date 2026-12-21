@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T16:10:25-03:00",
+  "checked_at": "2026-12-21T18:11:30-03:00",
   "status": "partial",
-  "coverage_note": "Comparado ao boletim comum 21/12 12h10. Open-Meteo consulta direta 21/12 16h09 nos mesmos 22 pontos amostrais (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí e São Carlos); 72 intervalos horário-final 21/12 17h–24/12 16h. Máximo móvel 6,1 mm/24h em São José dos Campos 21/12 16h–22/12 16h, picos 2,8 mm/1h em São José dos Campos até 22/12 14h e Registro até 23/12 00h; rajada máxima Itapeva 38,5 km/h 23/12 12h, estáveis. Campinas 0,6 mm/24h 21/12 17h–22/12 17h, Avaré 3,8 mm/24h 21/12 16h–22/12 16h. Sem mudança material nos riscos pontuais; redução de volumes remanescentes por avanço do horário não equivale a redução meteorológica. INMET API/página direta 503; Radar Extremo atualizado 21/12 14h47 reproduz os mesmos avisos laranja 56786/28939 (21/12 12h–23h59) e amarelos 56792/28942, 56789/28941 e 56795/28945 (21–23/12). RadarAlerta (https://radaralerta.com.br/clima/aviso-tempestade-perigo-mg-rj-sp-21-12-2026-56786/) reproduz 123 municípios paulistas nominalmente do mesmo aviso, agora discriminados no registro para evitar extrapolação das regiões gerais anteriormente informadas. Agência Sertão também informa 123; Radar Extremo menciona 124, sem município adicional inequivocamente associado à revisão do aviso. Trata-se de refinamento da cobertura, não evidência de expansão ou redução oficial; mantida revisão. A lista municipal é indireta, sem verificação integral no portal oficial; para amarelos mantidos recortes regionais, não todo município de cada área. Sem confirmação de cancelamento ou novo aviso para 24/12. Defesa Civil SP previsão Campinas acessada diretamente, atualização 21/12 09h17 inalterada: 2 mm/dia 21/12, 1 mm/dia 22/12, 0 mm/dia 23/12; rota de alertas timeout, mapa com erro. Cemaden 21/12 03h36 mantém risco hidrológico moderado RGI São Paulo. Previsões municipais baixas não invalidam avisos regionais de tempestades localizadas. Cobertura parcial não equivale a ausência de risco, prioridades operacionais não equivalem a níveis oficiais; emissão do modelo não informada.",
+  "coverage_note": "Comparação com boletim comum de 21/12 16h10. Open-Meteo direto 21/12 18h09, 22 pontos amostrais (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos); 72 intervalos horário-final 21/12 19h–24/12 18h. Máximo móvel 11,0 mm/24h em Registro 22/12 15h–23/12 15h, pico 6,7 mm/1h até 22/12 22h e rajada 42,8 km/h no mesmo horário; Campinas 1,5 mm/6h 21/12 18h–24h (36% prob. máx. horária), Taubaté 1,1 mm/6h (39%). Nenhum ponto alcança faixas horárias ou diárias do aviso INMET; não exclui tempestades localizadas. Sem mudança material nos riscos pontuais. Emissão do modelo não informada. INMET API e página oficial 503; Radar Extremo atualização 21/12 17h48 reproduz os mesmos avisos laranja 56786/28939 e amarelos 56792/28942, 56789/28941 e 56795/28945. Mantida lista anterior de 123 municípios do aviso laranja reproduzida por RadarAlerta (https://radaralerta.com.br/clima/aviso-tempestade-perigo-mg-rj-sp-21-12-2026-56786/); divergência 124 em Radar Extremo sem município adicional confirmado. Defesa Civil SP previsão direta Campinas atualização 09h17 inalterada: 2 mm/dia 21/12, 1 mm/dia 22/12 e 0 mm/dia 23/12. Painel direto de alertas timeout, IDAP oficial inacessível pela consulta web. Novos registros extremos e moderados da Defesa Civil Estadual recuperados indiretamente pelo espelho não oficial Uapé, que declara reprodução CAP/IDAP sem edição (https://recebiumalerta.uape.com.br/sp, leituras entre 17h18 e 17h59). Os cinco extremos foram emitidos antes da consulta anterior mas não estavam no boletim de referência; vigência informada até 23h30, não confirmação de chuva contínua. Localidades extraídas do texto, pois o campo de área do espelho é genérico São Paulo/SP; municípios vizinhos não nominados. Avisos moderados de Cajuru/Mococa e Itapetininga incluídos para acompanhamento; Salesópolis e Suzano/Mogi das Cruzes são recorte metropolitano, não extrapolados ao interior. Cemaden 21/12 03h36 risco hidrológico moderado RGI São Paulo mantido; boletim 22/12 não acessível. Sem confirmação de cancelamento ou aviso para 24/12. Cobertura parcial não significa ausência de risco; prioridade operacional diferente de nível oficial.",
   "alerts": [
     {
       "id": "openmeteo-20261218-19-assis-botucatu-acumulados",
@@ -16,14 +16,14 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-18T17:00:00-03:00",
       "end_at": "2026-12-21T23:59:00-03:00",
-      "rain": "21/12 16h–24h: Assis 0,2 mm/8h (78% prob. máx. horária); Botucatu 0,9 mm/8h (90%).",
-      "wind": "Máximas sustentadas: Assis 9,8 km/h às 23h; Botucatu 10,1 km/h às 17h.",
-      "gusts": "Máximas: Assis 20,9 km/h às 17h; Botucatu 21,6 km/h às 17h.",
+      "rain": "21/12 18h–24h: Assis 0,0 mm/6h (53% prob. máx. horária); Botucatu 0,0 mm/6h (57%).",
+      "wind": "Máximas sustentadas: Assis 9,6 km/h às 23h; Botucatu 4,2 km/h às 23h.",
+      "gusts": "Máximas: Assis 18,0 km/h até 24h; Botucatu 10,8 km/h às 23h.",
       "official_level": "Estimativa Open-Meteo; baixa precipitação restante, sem mudança material.",
       "impact": "Acompanhar pontos alagáveis e atividades externas.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 21/12 16h09",
+          "label": "Open-Meteo — consulta 21/12 18h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.6617,-22.8858&longitude=-50.4122,-48.445&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -40,14 +40,14 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-22T23:59:00-03:00",
-      "rain": "21/12 16h–24h: Rio Preto 1,2 mm/8h (37% prob. máx. horária), Ribeirão Preto 0,0 mm/8h (25%); 22/12 Rio Preto 0,7 mm/24h (51%), Ribeirão Preto 0,4 mm/24h (55%).",
-      "wind": "21/12 máximas sustentadas: Rio Preto 9,4 km/h até 24h, Ribeirão Preto 8,7 km/h às 23h; 22/12 Rio Preto 10,9 km/h às 01h e Ribeirão Preto 10,6 km/h às 18h.",
-      "gusts": "21/12 Rio Preto 17,6 km/h até 24h, Ribeirão Preto 18,0 km/h às 23h; 22/12 Rio Preto 28,8 km/h às 11h e Ribeirão Preto 32,0 km/h às 18h.",
+      "rain": "21/12 18h–24h: Rio Preto 0,0 mm/6h (30% prob. máx. horária), Ribeirão Preto 0,0 mm/6h (21%); 22/12 Rio Preto 0,2 mm/24h (51%), Ribeirão Preto 0,0 mm/24h (55%).",
+      "wind": "21/12 máximas sustentadas: Rio Preto 9,6 km/h e Ribeirão Preto 6,9 km/h até 24h; 22/12 Rio Preto 11,4 km/h às 01h e Ribeirão Preto 8,6 km/h às 06h.",
+      "gusts": "21/12 Rio Preto 17,3 km/h e Ribeirão Preto 13,3 km/h até 24h; 22/12 Rio Preto 28,4 km/h e Ribeirão Preto 23,0 km/h às 10h.",
       "official_level": "Estimativa Open-Meteo; baixa precipitação, sem alteração material.",
       "impact": "Priorizar áreas alagáveis e estruturas expostas no início da noite.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 21/12 16h09",
+          "label": "Open-Meteo — consulta 21/12 18h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.8113,-21.1775&longitude=-49.3758,-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -107,7 +107,7 @@
       "impact": "Possibilidade de alagamentos pontuais, queda de galhos, interrupções elétricas e impactos em deslocamentos e instalações expostas; acompanhar avisos locais.",
       "sources": [
         {
-          "label": "INMET aviso 56792 — início 21/12 10h03, revalidado 16h09 por reprodução",
+          "label": "INMET aviso 56792 — início 21/12 10h03, revalidado 21/12 18h09 por reprodução",
           "url": "https://avisos.inmet.gov.br/56792"
         },
         {
@@ -260,7 +260,7 @@
       "impact": "Priorizar verificação de vias suscetíveis a alagamentos, atividades externas e estruturas expostas; risco de árvores danificadas, interrupções elétricas e transtornos nos deslocamentos.",
       "sources": [
         {
-          "label": "INMET aviso 56786 — início 21/12 12h, revalidado 16h09 por reprodução",
+          "label": "INMET aviso 56786 — início 21/12 12h, revalidado 21/12 18h09 por reprodução",
           "url": "https://avisos.inmet.gov.br/56786"
         },
         {
@@ -305,7 +305,7 @@
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET aviso 56789 — início 22/12 00h, consultado 21/12 12h09 por reprodução",
+          "label": "INMET aviso 56789 — início 22/12 00h, revalidado 21/12 18h09 por reprodução",
           "url": "https://avisos.inmet.gov.br/56789"
         },
         {
@@ -346,12 +346,205 @@
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET aviso 56795 — início 23/12 00h, consultado 21/12 12h09 por reprodução",
+          "label": "INMET aviso 56795 — início 23/12 00h, revalidado 21/12 18h09 por reprodução",
           "url": "https://avisos.inmet.gov.br/56795"
         },
         {
           "label": "INMET aviso 28945 — endereço alternativo",
           "url": "https://alertas2.inmet.gov.br/28945"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205219-2026",
+      "revision": "1",
+      "title": "Chuva forte — alerta extremo Defesa Civil",
+      "regions": [
+        "Americana"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-21T15:50:00-03:00",
+      "end_at": "2026-12-21T23:30:00-03:00",
+      "rain": "Chuva forte, raios, vento e possibilidade de granizo. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Extremo; nº 205219/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Risco de alagamento, danos por vento/granizo e interrupções de deslocamento; buscar abrigo seguro e seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205219/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205218-2026",
+      "revision": "1",
+      "title": "Chuva forte — alerta extremo Defesa Civil",
+      "regions": [
+        "São Pedro",
+        "Águas de São Pedro"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-21T15:46:00-03:00",
+      "end_at": "2026-12-21T23:30:00-03:00",
+      "rain": "Chuva forte, raios, vento e possibilidade de granizo. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Extremo; nº 205218/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Risco de alagamento, danos por vento/granizo e interrupções de deslocamento; buscar abrigo seguro e seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205218/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205217-2026",
+      "revision": "1",
+      "title": "Chuva forte — alerta extremo Defesa Civil",
+      "regions": [
+        "Taubaté",
+        "Tremembé"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-21T15:40:00-03:00",
+      "end_at": "2026-12-21T23:30:00-03:00",
+      "rain": "Chuva forte, raios, vento e granizo; deslocamento de Taubaté para Tremembé. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Extremo; nº 205217/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Risco de alagamento, danos por vento/granizo e interrupções de deslocamento; buscar abrigo seguro e seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205217/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205216-2026",
+      "revision": "1",
+      "title": "Chuva forte — alerta extremo Defesa Civil",
+      "regions": [
+        "Monteiro Lobato"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-21T15:27:00-03:00",
+      "end_at": "2026-12-21T23:30:00-03:00",
+      "rain": "Chuva forte e persistente, raios, vento e possibilidade de granizo. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Extremo; nº 205216/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Risco de alagamento, danos por vento/granizo e interrupções de deslocamento; buscar abrigo seguro e seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205216/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205211-2026",
+      "revision": "1",
+      "title": "Chuva forte — alerta extremo Defesa Civil",
+      "regions": [
+        "Rio Claro",
+        "Itirapina"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-21T14:24:00-03:00",
+      "end_at": "2026-12-21T23:30:00-03:00",
+      "rain": "Chuva forte, raios, vento e possibilidade de granizo. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Extremo; nº 205211/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Risco de alagamento, danos por vento/granizo e interrupções de deslocamento; buscar abrigo seguro e seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205211/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205232-2026",
+      "revision": "1",
+      "title": "Chuva — alerta moderado Defesa Civil",
+      "regions": [
+        "Cajuru",
+        "Mococa"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-21T17:05:00-03:00",
+      "end_at": "2026-12-21T19:05:00-03:00",
+      "rain": "Chuva se espalhando, com vento e raios. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Moderado; nº 205232/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Acompanhar condições de vias e atividades externas; seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205232/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205221-2026",
+      "revision": "1",
+      "title": "Chuva — alerta moderado Defesa Civil",
+      "regions": [
+        "Itapetininga"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-21T16:02:00-03:00",
+      "end_at": "2026-12-21T23:50:00-03:00",
+      "rain": "Chuva, raios, vento e possibilidade de granizo. Volume não quantificado.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil Estadual SP — Moderado; nº 205221/2026, conforme reprodução CAP/IDAP em espelho público Uapé (consulta direta indisponível).",
+      "impact": "Acompanhar condições de vias e atividades externas; seguir orientações locais.",
+      "sources": [
+        {
+          "label": "Defesa Civil Nacional — IDAP, canal oficial; aviso 205221/2026 recuperado indiretamente",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial (acesso indisponível na consulta)",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         }
       ]
     }
