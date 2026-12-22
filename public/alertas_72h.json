@@ -1,9 +1,282 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T16:11:17-03:00",
+  "checked_at": "2026-12-22T18:10:57-03:00",
   "status": "partial",
-  "coverage_note": "Comparado ao boletim comum 22/12 12h12. Open-Meteo direto 16h09–16h10, 38 pontos: Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu. 72 horas completas de 22/12 16h a 25/12 16h, precipitação horário-final. Máximo móvel 3,3 mm/24h Cruzeiro; pico 3,2 mm/1h Cruzeiro; não atingidos critérios pluviométricos INMET nos pontos; antes 11,2 mm/24h e 5,5 mm/h nos 23 pontos, redução do horizonte remanescente, não cancelamento. Campinas 0,2 mm/8h, prob máxima 69%, sustentado 12,2 km/h, rajada 30,2 km/h às 17h. Emissão do modelo não informada. Franca 51,1 km/h às 19h, Ribeirão Preto 48,2 às 17h, Barretos 44,3 às 17h, Rio Preto 35,3 às 16h, picos inalterados. INMET API e páginas diretas HTTP 503; reproduções Trânsito Agora 16h08, ClimaBR e RadarAlerta confirmam 28953/56809 de 22/12 09h–23h59 (538 municípios) e 28951 de 23/12 00h–24/12 23h59 (217 municípios); recortes regionais identificados em ClimaBR, lista municipal completa não validada. Sem alteração de janela/nível/contagens. Defesa Civil painel direto timeout; CAP/IDAP reproduzido Uapé (https://recebiumalerta.uape.com.br/sp, 16h10) e Trânsito Agora (https://transitoagora.com.br/alertas-defesa-civil/sao-paulo, 16h08); 4 novos extremos e 3 novos moderados no interior identificado pelos textos; vizinhos não identificados não extrapolados. Outros avisos fora do interior (metropolitana/litoral) não listados. Boletim Cemaden 22/12 mantido, 23/12 não localizado; espelho Trânsito Agora 16h08 informa alerta moderado inundação Piracicaba emitido 12h30 e deslizamento São José dos Campos emitido 21/12 15h37; fim não disponível, registro nesta nota sem inventar vigência. Avisos locais expirados removidos sem pressupor cancelamento. Previsão pontual menor diverge dos avisos de chuva intensa; alertas prevalecem como orientação oficial. Cobertura parcial.",
+  "coverage_note": "Comparação boletim comum 22/12 16h11. Open-Meteo direto 18h09–18h10 em 53 pontos (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu, Mendonça, Ibirá, Potirendaba, São Manuel, Atibaia, Nazaré Paulista, São João da Boa Vista, Águas da Prata, Leme, Matão, Tabatinga, Pradópolis, Torrinha, São Pedro, Rio Claro); horizonte 72 intervalos completos, 22/12 18h–25/12 18h, precipitação horário-final. Máximo móvel 3,7 mm/24h Cruzeiro (24/12 17h–25/12 17h), máximo 3,2 mm/1h em Cruzeiro em 25/12 até 16h. Campinas 0,6 mm/72h, máximo móvel 0,5 mm/24h. Não atingidos limiares pluviométricos de aviso INMET nos pontos; divergência com tempestades localizadas, não invalida alertas. Emissão do modelo não informada. Franca 51,1 km/h às 19h 22/12 mantido; Barretos 51,8 km/h 25/12 às 17h, nova janela no boletim sem evidência de mudança de rodada; picos de 22/12 em Ribeirão Preto e Barretos transcorridos, não pressupõem cancelamento. INMET API HTTP 503, reproduções Trânsito Agora 18h04 confirmam amarelos 28953/56809 e 28951/56807, 538 e 217 municípios e janelas anteriores mantidas. Recortes regionais anteriores preservados; lista municipal completa não validada. Defesa Civil painel direto timeout; reprodução CAP/IDAP Uapé (https://recebiumalerta.uape.com.br/sp, leitura 18h09) e Trânsito Agora (https://transitoagora.com.br/alertas-defesa-civil/sao-paulo, 18h04): cinco novos extremos de interesse interior (205379, 205378, 205366, 205363, 205361) e dois moderados (205355, 205353). Piracaia agravada de moderado para extremo com expansão a Atibaia e Nazaré Paulista, avisos coexistem. 205379 cita “Arapua”, topônimo não identificado com segurança, não inferido Irapuã; vizinhos sem identificação não extrapolados. Dois novos moderados genéricos nº 205380 e 205372 sem municípios nominais, não atribuídos ao interior. Outros avisos metropolitanos/litorâneos não incluídos. Cemaden boletim direto 23/12 publicado 16h03 atualizado 16h04, risco geológico moderado São José dos Campos (região intermediária); não menciona SP no risco hidrológico de 23/12, não é cancelamento dos avisos de 22/12. Alertas municipais Piracicaba 12h30 e São José dos Campos 21/12 15h37 sem fim disponível na reprodução, permanecem registrados nesta nota. Luís Antônio/São Carlos 205327, Barretos 22/12 expiraram naturalmente, removidos; nenhum cancelamento confirmado. Cobertura parcial.",
   "alerts": [
+    {
+      "id": "defesacivil-sp-205379-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta extremo Defesa Civil",
+      "regions": [
+        "Mendonça",
+        "Ibirá",
+        "Potirendaba"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-22T17:43:00-03:00",
+      "end_at": "2026-12-22T20:00:00-03:00",
+      "rain": "Aviso: chuva forte persistente, raios, vento e possibilidade de granizo; também cita “Arapua”, topônimo não validado; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–20h (2h, intervalos horários completos até o fim do aviso): Mendonça 0,0 mm (12% prob. máxima horária); Ibirá 0,0 mm (14% prob. máxima horária); Potirendaba 0,0 mm (13% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 9,2–10,9 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 15,1–18,0 km/h.",
+      "official_level": "Defesa Civil Estadual SP — extremo, aviso 205379/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Possíveis transtornos em vias, raios, alagamentos pontuais e danos a estruturas expostas; seguir orientação oficial.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205379/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.166,-21.08,-21.044&longitude=-49.579,-49.239,-49.376&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205378-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta extremo Defesa Civil",
+      "regions": [
+        "Botucatu",
+        "São Manuel"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-22T17:36:00-03:00",
+      "end_at": "2026-12-22T20:00:00-03:00",
+      "rain": "Aviso: chuva forte persistente, raios, vento e possibilidade de granizo; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–20h (2h, intervalos horários completos até o fim do aviso): Botucatu 0,0 mm (38% prob. máxima horária); São Manuel 0,0 mm (20% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,4–7,8 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 12,6–14,0 km/h.",
+      "official_level": "Defesa Civil Estadual SP — extremo, aviso 205378/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Possíveis transtornos em vias, raios, alagamentos pontuais e danos a estruturas expostas; seguir orientação oficial.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205378/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.8858,-22.732&longitude=-48.445,-48.572&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205366-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta extremo Defesa Civil",
+      "regions": [
+        "Atibaia",
+        "Piracaia",
+        "Nazaré Paulista"
+      ],
+      "priority": "critica",
+      "change": "agravado",
+      "start_at": "2026-12-22T17:02:00-03:00",
+      "end_at": "2026-12-22T20:00:00-03:00",
+      "rain": "Aviso: chuva persistente avançando de Atibaia para Piracaia e Nazaré Paulista, raios e vento; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–20h (2h, intervalos horários completos até o fim do aviso): Atibaia 0,0 mm (48% prob. máxima horária); Piracaia 0,0 mm (35% prob. máxima horária); Nazaré Paulista 0,0 mm (44% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 4,6–7,1 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 20,2–23,0 km/h.",
+      "official_level": "Defesa Civil Estadual SP — extremo, aviso 205366/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Possíveis transtornos em vias, raios, alagamentos pontuais e danos a estruturas expostas; seguir orientação oficial.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205366/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.116,-23.0539,-23.181&longitude=-46.55,-46.3583,-46.395&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205363-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta extremo Defesa Civil",
+      "regions": [
+        "São João da Boa Vista",
+        "Águas da Prata"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-22T16:49:00-03:00",
+      "end_at": "2026-12-22T19:45:00-03:00",
+      "rain": "Aviso: chuva persistente, raios, vento e possibilidade de granizo; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): São João da Boa Vista 0,0 mm (32% prob. máxima horária); Águas da Prata 0,0 mm (32% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,3 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 12,6 km/h.",
+      "official_level": "Defesa Civil Estadual SP — extremo, aviso 205363/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Possíveis transtornos em vias, raios, alagamentos pontuais e danos a estruturas expostas; seguir orientação oficial.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205363/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.969,-21.936&longitude=-46.798,-46.716&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205361-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta extremo Defesa Civil",
+      "regions": [
+        "Leme"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-22T16:44:00-03:00",
+      "end_at": "2026-12-22T19:45:00-03:00",
+      "rain": "Aviso: chuva forte, raios, vento e possibilidade de granizo; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Leme 0,0 mm (55% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,7 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 17,3 km/h.",
+      "official_level": "Defesa Civil Estadual SP — extremo, aviso 205361/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Possíveis transtornos em vias, raios, alagamentos pontuais e danos a estruturas expostas; seguir orientação oficial.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205361/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.185&longitude=-47.39&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205355-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Matão",
+        "Tabatinga",
+        "Pradópolis"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T16:28:00-03:00",
+      "end_at": "2026-12-22T19:30:00-03:00",
+      "rain": "Aviso: chuva forte, raios e vento; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Matão 0,0 mm (45% prob. máxima horária); Tabatinga 0,0 mm (22% prob. máxima horária); Pradópolis 0,0 mm (26% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 7,2–8,1 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 15,5–20,9 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, aviso 205355/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos, drenagem e atividades externas; atenção a raios e vento.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205355/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.604,-21.716,-21.359&longitude=-48.365,-48.688,-48.065&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205353-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Torrinha",
+        "São Pedro",
+        "Rio Claro"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T16:25:00-03:00",
+      "end_at": "2026-12-22T19:30:00-03:00",
+      "rain": "Aviso: chuva forte, raios e vento; sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Torrinha 0,0 mm (35% prob. máxima horária); São Pedro 0,0 mm (41% prob. máxima horária); Rio Claro 0,0 mm (40% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 2,9–3,6 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 13,0–18,7 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, aviso 205353/2026 reproduzido do CAP/IDAP; painel direto indisponível. Estimativa pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos, drenagem e atividades externas; atenção a raios e vento.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205353/2026, reprodução lida 22/12 18h09",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.423,-22.548,-22.4114&longitude=-48.17,-47.913,-47.5619&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "cemaden-20261223-geologico-sp",
+      "revision": "1",
+      "title": "Risco geológico moderado — Cemaden",
+      "regions": [
+        "Região Geográfica Intermediária de São José dos Campos"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-23T00:00:00-03:00",
+      "end_at": "2026-12-23T23:59:00-03:00",
+      "rain": "Pancadas rápidas e potencialmente fortes, somadas a acumulados recentes; sem volume quantificado no boletim.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Cemaden — previsão oficial de risco geológico moderado para 23/12; publicada 22/12 16h03, atualizada 16h04. Boletim diário sem hora específica.",
+      "impact": "Possibilidade de deslizamentos pontuais em encostas e taludes suscetíveis; monitorar acessos e áreas vulneráveis.",
+      "sources": [
+        {
+          "label": "Cemaden — boletim 23/12, atualizado 22/12 16h04",
+          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/23-12-2026-previsao-de-riscos-geo-hidrologicos"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261225-rajadas-barretos",
+      "revision": "1",
+      "title": "Rajadas — Barretos em 25/12",
+      "regions": [
+        "Barretos"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-25T16:00:00-03:00",
+      "end_at": "2026-12-25T17:00:00-03:00",
+      "rain": "0,9 mm/1h até 17h (30% prob. horária).",
+      "wind": "Sustentado 19,4 km/h às 17h.",
+      "gusts": "51,8 km/h às 17h.",
+      "official_level": "Estimativa Open-Meteo, nova janela de acompanhamento no boletim; não aviso oficial ou confirmação de alteração do modelo anterior.",
+      "impact": "Atenção a instalações expostas e atividades externas.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 22/12 18h09",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5572&longitude=-48.5678&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
     {
       "id": "defesacivil-sp-205329-2026",
       "revision": "1",
@@ -12,12 +285,12 @@
         "Ribeirão Preto"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T14:27:00-03:00",
       "end_at": "2026-12-22T23:30:00-03:00",
-      "rain": "Aviso: chuva forte com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–23h (7h, somente intervalos completos restantes): Ribeirão Preto 0,5 mm (54% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 16,0 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 48,2 km/h na janela restante.",
+      "rain": "Aviso: chuva forte com raios e vento, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–23h (5h, intervalos horários completos até o fim do aviso): Ribeirão Preto 0,0 mm (29% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 10,6 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 23,0 km/h.",
       "official_level": "Defesa Civil Estadual SP — extremo (ID 205329/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Risco de alagamentos localizados, raios e transtornos em vias e estruturas; priorizar abrigo seguro e orientação oficial.",
       "sources": [
@@ -30,40 +303,8 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.1775&longitude=-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
-        }
-      ]
-    },
-    {
-      "id": "defesacivil-sp-205327-2026",
-      "revision": "1",
-      "title": "Chuvas intensas — alerta extremo Defesa Civil",
-      "regions": [
-        "Luís Antônio",
-        "São Carlos"
-      ],
-      "priority": "critica",
-      "change": "novo",
-      "start_at": "2026-12-22T14:24:00-03:00",
-      "end_at": "2026-12-22T17:00:00-03:00",
-      "rain": "Aviso: chuva forte com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–17h (1h, somente intervalos completos restantes): Luís Antônio 0,7 mm (65% prob. máxima horária); São Carlos 0,3 mm (64% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 10,3–11,7 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 24,1–31,7 km/h na janela restante.",
-      "official_level": "Defesa Civil Estadual SP — extremo (ID 205327/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
-      "impact": "Risco de alagamentos localizados, raios e transtornos em vias e estruturas; priorizar abrigo seguro e orientação oficial.",
-      "sources": [
-        {
-          "label": "IDAP — aviso 205327/2026, reproduzido 22/12 16h08–16h10",
-          "url": "https://idap.mdr.gov.br/#/home/inicio"
-        },
-        {
-          "label": "Defesa Civil SP — painel direto indisponível",
-          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
-        },
-        {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
-          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.55,-22.0174&longitude=-47.78,-47.8909&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     },
@@ -76,12 +317,12 @@
         "Cachoeira Paulista"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T15:45:00-03:00",
       "end_at": "2026-12-22T19:00:00-03:00",
-      "rain": "Aviso: chuva forte com raios e vento, possibilidade de granizo, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Cruzeiro 0,0 mm (98% prob. máxima horária); Cachoeira Paulista 0,0 mm (68% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 5,7–6,1 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 15,1–16,9 km/h na janela restante.",
+      "rain": "Aviso: chuva forte com raios e vento, possibilidade de granizo, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Cruzeiro 0,0 mm (62% prob. máxima horária); Cachoeira Paulista 0,0 mm (36% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 0,9–2,2 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 8,6–9,4 km/h.",
       "official_level": "Defesa Civil Estadual SP — extremo (ID 205348/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Risco de alagamentos localizados, raios e transtornos em vias e estruturas; priorizar abrigo seguro e orientação oficial.",
       "sources": [
@@ -94,7 +335,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.5771,-22.665&longitude=-44.969,-45.009&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -108,12 +349,12 @@
         "Pirassununga"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T15:42:00-03:00",
       "end_at": "2026-12-22T19:00:00-03:00",
-      "rain": "Aviso: chuva forte com raios e vento, possibilidade de granizo, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Porto Ferreira 2,3 mm (79% prob. máxima horária); Pirassununga 1,0 mm (74% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 10,1–16,1 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 23,0–31,3 km/h na janela restante.",
+      "rain": "Aviso: chuva forte com raios e vento, possibilidade de granizo, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Porto Ferreira 0,2 mm (55% prob. máxima horária); Pirassununga 0,0 mm (50% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 6,5–7,2 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 13,3–16,2 km/h.",
       "official_level": "Defesa Civil Estadual SP — extremo (ID 205347/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Risco de alagamentos localizados, raios e transtornos em vias e estruturas; priorizar abrigo seguro e orientação oficial.",
       "sources": [
@@ -126,7 +367,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.853,-21.997&longitude=-47.479,-47.425&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -142,12 +383,12 @@
         "Paraguaçu Paulista"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T15:15:00-03:00",
       "end_at": "2026-12-22T19:00:00-03:00",
-      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Assis 0,8 mm (54% prob. máxima horária); Palmital 0,2 mm (42% prob. máxima horária); Maracaí 0,0 mm (41% prob. máxima horária); Paraguaçu Paulista 0,1 mm (55% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 8,0–11,9 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 21,2–24,1 km/h na janela restante.",
+      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Assis 0,0 mm (25% prob. máxima horária); Palmital 0,0 mm (16% prob. máxima horária); Maracaí 0,0 mm (20% prob. máxima horária); Paraguaçu Paulista 0,0 mm (31% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,5–9,1 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 19,4–23,4 km/h.",
       "official_level": "Defesa Civil Estadual SP — moderado (ID 205340/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Atenção a raios, ventos, acessos e atividades externas; acompanhar Defesa Civil local.",
       "sources": [
@@ -160,7 +401,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.6617,-22.789,-22.61,-22.4114&longitude=-50.4122,-50.217,-50.67,-50.5756&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -175,12 +416,12 @@
         "Itaberá"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T15:09:00-03:00",
       "end_at": "2026-12-22T19:20:00-03:00",
-      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Ribeirão Branco 0,0 mm (59% prob. máxima horária); Itapeva 0,0 mm (50% prob. máxima horária); Itaberá 0,7 mm (42% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 7,2–10,7 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 23,4–26,3 km/h na janela restante.",
+      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Ribeirão Branco 0,0 mm (33% prob. máxima horária); Itapeva 0,0 mm (25% prob. máxima horária); Itaberá 0,0 mm (17% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 3,4–7,6 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 14,0–19,4 km/h.",
       "official_level": "Defesa Civil Estadual SP — moderado (ID 205338/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Atenção a raios, ventos, acessos e atividades externas; acompanhar Defesa Civil local.",
       "sources": [
@@ -193,7 +434,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-24.22,-23.9822,-23.86&longitude=-48.76,-48.8756,-49.14&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -208,12 +449,12 @@
         "Ipaussu"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-22T14:47:00-03:00",
       "end_at": "2026-12-22T19:00:00-03:00",
-      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Piraju 0,0 mm (43% prob. máxima horária); Cerqueira César 0,5 mm (62% prob. máxima horária); Ipaussu 0,0 mm (39% prob. máxima horária).",
-      "wind": "Open-Meteo — máximas sustentadas por ponto: 6,6–7,0 km/h na janela restante.",
-      "gusts": "Open-Meteo — máximas por ponto: 16,2–18,0 km/h na janela restante.",
+      "rain": "Aviso: chuva isolada com raios e vento, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Piraju 0,0 mm (25% prob. máxima horária); Cerqueira César 0,0 mm (37% prob. máxima horária); Ipaussu 0,0 mm (21% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,2–6,6 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 14,8–15,8 km/h.",
       "official_level": "Defesa Civil Estadual SP — moderado (ID 205333/2026), reproduzido do CAP/IDAP; sem confirmação pelo painel direto. Previsão pontual distinta do aviso.",
       "impact": "Atenção a raios, ventos, acessos e atividades externas; acompanhar Defesa Civil local.",
       "sources": [
@@ -226,7 +467,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09–16h10",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.193,-23.036,-23.057&longitude=-49.383,-49.165,-49.627&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -243,14 +484,14 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-22T23:59:00-03:00",
-      "rain": "22/12 16h–24h (8h): Rio Preto 0,1 mm (24% prob. máxima horária), Ribeirão Preto 0,5 mm (54%).",
-      "wind": "Máximas sustentadas: Rio Preto 12,1 km/h às 22h; Ribeirão Preto 16,0 km/h às 16h.",
-      "gusts": "Rio Preto 35,3 km/h às 16h; Ribeirão Preto 48,2 km/h às 17h; sem alteração do pico.",
+      "rain": "Open-Meteo, por ponto, 22/12 18h–24h (6h, intervalos horários completos até o fim do aviso): São José do Rio Preto 0,0 mm (8% prob. máxima horária); Ribeirão Preto 0,0 mm (29% prob. máxima horária).",
+      "wind": "Open-Meteo — máximas sustentadas 18h–24h: Rio Preto 12,1 km/h; Ribeirão Preto 10,6 km/h.",
+      "gusts": "Open-Meteo — máximas 18h–24h: Rio Preto 27,7 km/h, Ribeirão Preto 23,0 km/h; picos anteriores já transcorridos.",
       "official_level": "Estimativa Open-Meteo, sem alteração material de rajadas; avisos oficiais separados.",
       "impact": "Acompanhar estruturas expostas e atividades externas, sobretudo à tarde.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 22/12 12h09",
+          "label": "Open-Meteo — consulta 22/12 18h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.8113,-21.1775&longitude=-49.3758,-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -282,11 +523,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28953/56809 reproduzido 22/12 16h08; 538 municípios paulistas informados; recortes regionais reproduzidos, abrangência municipal não integralmente verificada. Sem alteração material frente às 12h.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28953/56809 reproduzido 22/12 18h04; 538 municípios paulistas informados; recortes regionais reproduzidos, abrangência municipal não integralmente verificada. Sem alteração material frente às 16h11.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET aviso 28953 — reprodução consultada 16h08",
+          "label": "INMET aviso 28953 — reprodução consultada 18h04",
           "url": "https://alertas2.inmet.gov.br/28953"
         },
         {
@@ -315,11 +556,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28951/56807 reproduzido 22/12 16h08; 217 municípios paulistas informados; recortes regionais reproduzidos, abrangência municipal não integralmente verificada. Sem alteração material frente às 12h.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28951/56807 reproduzido 22/12 18h04; 217 municípios paulistas informados; recortes regionais reproduzidos, abrangência municipal não integralmente verificada. Sem alteração material frente às 16h11.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET aviso 28951 — reprodução consultada 16h08",
+          "label": "INMET aviso 28951 — reprodução consultada 18h04",
           "url": "https://alertas2.inmet.gov.br/28951"
         },
         {
@@ -380,29 +621,6 @@
       ]
     },
     {
-      "id": "openmeteo-20261222-rajadas-barretos",
-      "revision": "2",
-      "title": "Rajadas — Barretos",
-      "regions": [
-        "Barretos"
-      ],
-      "priority": "atencao",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-22T16:00:00-03:00",
-      "end_at": "2026-12-22T18:00:00-03:00",
-      "rain": "22/12, 16h–18h: consultar estimativa horária; 0,5 mm/1h até 18h (22% prob.).",
-      "wind": "Máximo sustentado 22,9 km/h às 17h.",
-      "gusts": "44,3 km/h às 17h, sem alteração material.",
-      "official_level": "Estimativa Open-Meteo, sem alteração material.",
-      "impact": "Atenção a estruturas leves expostas e atividades externas; acompanhar alertas locais.",
-      "sources": [
-        {
-          "label": "Open-Meteo — consulta 22/12 12h09",
-          "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5572&longitude=-48.5678&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
-        }
-      ]
-    },
-    {
       "id": "openmeteo-20261222-rajadas-franca",
       "revision": "1",
       "title": "Rajadas — Franca",
@@ -437,9 +655,9 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-22T11:01:00-03:00",
       "end_at": "2026-12-22T19:30:00-03:00",
-      "rain": "Aviso: chuva com raios e vento, sem volume quantificado. Open-Meteo, por ponto municipal: 22/12 16h–19h (3h, somente intervalos completos restantes): Piracaia 0,0 mm (69% prob. máxima horária); Igaratá 0,0 mm (63% prob. máxima horária).",
-      "wind": "Open-Meteo: máximas sustentadas por ponto 7,2–11,4 km/h.",
-      "gusts": "Open-Meteo: rajadas máximas por ponto 21,2–23,0 km/h.",
+      "rain": "Aviso: chuva com raios e vento, sem volume quantificado. Open-Meteo, por ponto, 22/12 18h–19h (1h, intervalos horários completos até o fim do aviso): Piracaia 0,0 mm (35% prob. máxima horária); Igaratá 0,0 mm (30% prob. máxima horária).",
+      "wind": "Open-Meteo — faixa das máximas sustentadas por ponto: 5,5–7,1 km/h.",
+      "gusts": "Open-Meteo — faixa das máximas de rajadas por ponto: 10,4–23,0 km/h.",
       "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205291/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
       "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
       "sources": [
@@ -452,7 +670,7 @@
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 16h09",
+          "label": "Open-Meteo — consulta 22/12 18h09–18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.0539,-23.2042&longitude=-46.3583,-46.1564&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
