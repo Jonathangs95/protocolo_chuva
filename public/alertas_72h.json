@@ -1,64 +1,54 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T10:10:12-03:00",
+  "checked_at": "2026-12-22T12:12:03-03:00",
   "status": "partial",
-  "coverage_note": "Comparação com boletim comum de 22/12 07h10. Open-Meteo consultado diretamente 22/12 10h09 nos mesmos 22 pontos amostrais (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos); 72 intervalos horário-final 22/12 11h–25/12 10h. Máximo 9,8 mm/24h em Araraquara 22/12 10h–23/12 10h, pico 7,5 mm/1h até 16h (prob. 58%, sustentado 14,2 km/h, rajada 46,1 km/h). Rajada máxima Barretos 55,8 km/h às 18h; Rio Preto 40,3 às 17h e Ribeirão Preto 37,1 às 18h, todos inalterados. Campinas 3,3 mm/14h 22/12 10h–24h (prob. máxima horária 78%, sustentado máximo 7,7 km/h às 12h, rajada 29,5 km/h às 15h); probabilidade aumentou, sem agravamento material da intensidade prevista, mudança no acumulado remanescente por avanço da janela. Nenhum ponto atingiu faixas de chuva do INMET. Emissão do modelo não informada. Araras adicionado como ponto específico após novo alerta, consulta 10h10: 0,7 mm/2h 10h–12h, prob. máxima horária 67%, sustentado máximo 8,5 km/h e rajada 23,4 km/h às 12h, estimativa pontual divergente do alerta de chuvas intensas, que descreve chuva isolada com raios. Defesa Civil SP painel direto acessado às 10h09: novo alerta moderado confirmado para região de Araras; texto 09h05, vigência exibida 12h–15h aparentemente UTC; reprodução CAP/IDAP nº 205280/2026 no espelho Uapé (https://recebiumalerta.uape.com.br/sp/alerta-moderado-de-chuvas-intensas-205280-2026, leitura 09h53) confirma emissão 09h06 e fim 12h local; municípios vizinhos não nominados. Não implica chuva forte contínua nem confirmação de acumulado. Previsão direta Campinas atualizada 08h21: 1 mm/dia 22/12, 0 mm/dia 23/12 e 1 mm/dia 24/12, mapa indisponível. INMET API/página direta HTTP 503; texto indexado oficial e Radar Extremo atualizado 09h03 confirmam mesmos amarelos 56789/28941 e 56795/28945; laranja em Monteiro Lobato no espelho decorre de medição 54,8 mm/24h, não novo alerta laranja oficial. Olha o Tempo (https://www.olhaotempo.com.br/sp/alertas/, leitura 21/12 23h48) cita 645 municípios de SP para cada amarelo, sem alteração comprovada na área do aviso, lista municipal integral não verificada diretamente; mantidos recortes oficiais. Sem novos avisos INMET confirmados para 24–25/12 ou cancelamento. Cemaden boletim de 22/12 publicado 21/12 15h58 mantido, nenhum de 23/12 identificado. Cobertura parcial não significa ausência de risco; previsão pontual não invalida alerta regional.",
+  "coverage_note": "Comparação com boletim comum 22/12 10h10. Open-Meteo direto 22/12 12h09 nos 23 pontos (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras); 72 intervalos horário-final 22/12 13h–25/12 12h. Máximo móvel 11,2 mm/24h Araraquara 22/12 13h–23/12 13h; pico 5,5 mm/1h até 16h, prob. 58%, rajada 46,8 km/h. Campinas 1,7 mm/12h 12h–24h, prob. máxima horária 78%, sustentado máx. 12,2 km/h às 17h e rajada 33,8 km/h às 13h. Rajadas máximas 22/12 Franca 51,1 às 19h (antes 31,7 às 19h), Ribeirão Preto 48,2 às 17h (antes 37,1 às 18h); Barretos 44,3 às 17h (antes 55,8 às 18h). Rio Preto 35,3 às 16h (antes 40,3 às 17h). Consulta complementar Open-Meteo 12h10 em 13 pontos dos novos avisos locais (Caçapava, Jacareí, Taquarituba, Itaí, Taguaí, Paranapanema, Rio Claro, Limeira, Rancharia, Quatá, Paraguaçu Paulista, Piracaia, Igaratá), totais por município em intervalos horários completos restantes até o final de cada aviso; não são totais regionais. Emissão do modelo não informada; não atingidos limiares de precipitação INMET nos 23 pontos de referência. INMET API/páginas diretas e 28951 HTTP 503. Radar Extremo atualizado 11h18 (https://radarextremo.com.br/temporal/sp/) lista amarelos 28953 e 28951, este com extensão 23/12 00h–24/12 23h59. Trânsito Agora (https://transitoagora.com.br/alertas-defesa-civil/sao-paulo, 11h18) confirma janela e relata 538 municípios no aviso de 22/12 09h–23h59, 217 no aviso de 23–24/12, redução em relação aos 645 anteriormente reproduzidos (Olha o Tempo); relação nominal/recortes municipais novos não acessíveis. Não se assume exclusão ou permanência de município específico, nem cancelamento oficial dos avisos 56789/28941 e 56795/28945; consolidados registros por janela com IDs lógicos anteriores, mantendo dados anteriores como referência de cobertura e explicando provável atualização. Recorte anterior de ambos: Campinas, Piracicaba, Rio Preto, Ribeirão Preto, Araraquara, Araçatuba, Vale do Paraíba, Macro Metropolitana, Presidente Prudente, Bauru, Itapetininga, Marília, Assis, Litoral Sul, Metropolitana de SP. Não extrapolado integralmente até 24/12. Defesa Civil SP painel direto e alternativa timeout; 5 novos avisos moderados de chuvas intensas, recuperados indiretamente do CAP/IDAP no espelho Uapé (https://recebiumalerta.uape.com.br/sp, leitura 11h59–12h10); municípios extraídos do texto, vizinhos sem identificação; alerta Araras 205280 expirou 12h sem cancelamento. Previsão Campinas direta 09h21 inalterada (1 mm 22/12, 0 mm 23/12, 1 mm 24/12; mapa erro). Cemaden 22/12 publicado 21/12 15h58 mantido; boletim 23/12 não localizado. Redução ou ampliação não implica ausência de risco, previsão pontual não invalida avisos regionais. Cobertura parcial.",
   "alerts": [
     {
       "id": "openmeteo-20261219-20-rajadas-rio-preto-ribeirao",
-      "revision": "9",
+      "revision": "10",
       "title": "Acompanhamento — Rio Preto e Ribeirão Preto",
       "regions": [
         "São José do Rio Preto",
         "Ribeirão Preto"
       ],
       "priority": "atencao",
-      "change": "em acompanhamento",
+      "change": "agravado",
       "start_at": "2026-12-19T00:00:00-03:00",
       "end_at": "2026-12-22T23:59:00-03:00",
-      "rain": "22/12 10h–24h: Rio Preto 1,1 mm/14h (55% prob. máx. horária); Ribeirão Preto 1,3 mm/14h (65%).",
-      "wind": "Máximas sustentadas: Rio Preto 16,0 km/h às 16h; Ribeirão Preto 15,3 km/h às 17h.",
-      "gusts": "Rio Preto 40,3 km/h às 17h; Ribeirão Preto 37,1 km/h às 18h; inalteradas desde 07h09.",
-      "official_level": "Estimativa Open-Meteo; rajadas mantidas desde a consulta anterior; precipitação baixa no ponto. Aviso INMET amarelo regional separado.",
+      "rain": "22/12 12h–24h: Rio Preto 1,4 mm/12h (55% prob. máx. horária), Ribeirão Preto 1,2 mm/12h (65%).",
+      "wind": "Máximas sustentadas: Rio Preto 12,1 km/h às 22h; Ribeirão Preto 16,0 km/h às 16h.",
+      "gusts": "Rio Preto 35,3 km/h às 16h (antes 40,3 às 17h); Ribeirão Preto 48,2 km/h às 17h (antes 37,1 às 18h).",
+      "official_level": "Estimativa Open-Meteo; agravamento de rajadas em Ribeirão Preto e redução em Rio Preto; aviso regional INMET separado.",
       "impact": "Acompanhar estruturas expostas e atividades externas, sobretudo à tarde.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 22/12 10h09",
+          "label": "Open-Meteo — consulta 22/12 12h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.8113,-21.1775&longitude=-49.3758,-47.8103&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     },
     {
       "id": "inmet-56789-tempestade-sp-interior",
-      "revision": "1",
+      "revision": "2",
       "title": "Tempestade — amarelo INMET 22/12",
       "regions": [
-        "Região de Campinas",
-        "Região de Piracicaba",
-        "Região de São José do Rio Preto",
-        "Região de Ribeirão Preto",
-        "Região de Araraquara",
-        "Região de Araçatuba",
-        "Vale do Paraíba Paulista",
-        "Macro Metropolitana Paulista",
-        "Região de Presidente Prudente",
-        "Região de Bauru",
-        "Região de Itapetininga",
-        "Região de Marília",
-        "Região de Assis",
-        "Litoral Sul Paulista",
-        "Metropolitana de São Paulo"
+        "Estado de São Paulo — recorte parcial (538 municípios segundo reprodução; lista não verificada)"
       ],
       "priority": "alta",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-22T00:00:00-03:00",
+      "change": "reduzido",
+      "start_at": "2026-12-22T09:00:00-03:00",
       "end_at": "2026-12-22T23:59:00-03:00",
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso 56789/28941; janela confirmada no texto indexado do aviso oficial e reprodução pública, relação municipal completa não acessível.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28953 em reprodução atualizada (11h18), redução de área informada de 645 para 538 municípios; recorte nominal não verificado. Consolidação de 56789/28941, sem confirmação direta de cancelamento.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
+        {
+          "label": "INMET aviso 28953 — reproduzido 22/12 11h18",
+          "url": "https://alertas2.inmet.gov.br/28953"
+        },
         {
           "label": "INMET — aviso 56789, consultado 22/12 10h09 (texto indexado)",
           "url": "https://avisos.inmet.gov.br/56789"
@@ -71,35 +61,25 @@
     },
     {
       "id": "inmet-56795-tempestade-sp-interior",
-      "revision": "1",
-      "title": "Tempestade — amarelo INMET 23/12",
+      "revision": "2",
+      "title": "Tempestade — amarelo INMET 23–24/12",
       "regions": [
-        "Região de Campinas",
-        "Região de Piracicaba",
-        "Região de São José do Rio Preto",
-        "Região de Ribeirão Preto",
-        "Região de Araraquara",
-        "Região de Araçatuba",
-        "Vale do Paraíba Paulista",
-        "Macro Metropolitana Paulista",
-        "Região de Presidente Prudente",
-        "Região de Bauru",
-        "Região de Itapetininga",
-        "Região de Marília",
-        "Região de Assis",
-        "Litoral Sul Paulista",
-        "Metropolitana de São Paulo"
+        "Estado de São Paulo — recorte parcial (217 municípios segundo reprodução; lista não verificada)"
       ],
       "priority": "alta",
-      "change": "em acompanhamento",
+      "change": "agravado",
       "start_at": "2026-12-23T00:00:00-03:00",
-      "end_at": "2026-12-23T23:59:00-03:00",
+      "end_at": "2026-12-24T23:59:00-03:00",
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso 56795/28945; janela confirmada no texto indexado do aviso oficial e reprodução pública, relação municipal completa não acessível.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28951 reproduzido 11h18; extensão até 24/12, redução de área informada de 645 para 217 municípios, sem confirmação municipal. Consolidação de 56795/28945, sem confirmação direta de cancelamento.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
+        {
+          "label": "INMET aviso 28951 — reproduzido 22/12 11h18",
+          "url": "https://alertas2.inmet.gov.br/28951"
+        },
         {
           "label": "INMET — aviso 56795, consultado 22/12 10h09 (texto indexado)",
           "url": "https://avisos.inmet.gov.br/56795"
@@ -163,51 +143,213 @@
     },
     {
       "id": "openmeteo-20261222-rajadas-barretos",
-      "revision": "1",
+      "revision": "2",
       "title": "Rajadas — Barretos",
       "regions": [
         "Barretos"
       ],
       "priority": "atencao",
-      "change": "em acompanhamento",
-      "start_at": "2026-12-22T17:00:00-03:00",
+      "change": "reduzido",
+      "start_at": "2026-12-22T16:00:00-03:00",
       "end_at": "2026-12-22T18:00:00-03:00",
-      "rain": "1,0 mm/1h até 18h, probabilidade 22%.",
-      "wind": "12,9 km/h às 18h (sustentado a 10 m).",
-      "gusts": "55,8 km/h às 18h.",
-      "official_level": "Estimativa Open-Meteo de rajada, não alerta oficial pontual; inalterada desde 07h09.",
+      "rain": "22/12, 16h–18h: consultar estimativa horária; 0,5 mm/1h até 18h (22% prob.).",
+      "wind": "Máximo sustentado 22,9 km/h às 17h.",
+      "gusts": "44,3 km/h às 17h (antes 55,8 km/h às 18h).",
+      "official_level": "Estimativa Open-Meteo; redução material e antecipação do pico; não alerta oficial pontual.",
       "impact": "Atenção a estruturas leves expostas e atividades externas; acompanhar alertas locais.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 22/12 10h09",
+          "label": "Open-Meteo — consulta 22/12 12h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5572&longitude=-48.5678&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     },
     {
-      "id": "defesacivil-sp-205280-2026",
+      "id": "openmeteo-20261222-rajadas-franca",
+      "revision": "1",
+      "title": "Rajadas — Franca",
+      "regions": [
+        "Franca"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-22T18:00:00-03:00",
+      "end_at": "2026-12-22T19:00:00-03:00",
+      "rain": "0,3 mm/1h até 19h (32% prob. horária).",
+      "wind": "Sustentado 11,0 km/h às 19h; 24,0 km/h às 18h.",
+      "gusts": "51,1 km/h às 19h (antes 31,7 km/h).",
+      "official_level": "Estimativa Open-Meteo — agravamento material de rajada; não aviso oficial pontual.",
+      "impact": "Atenção a estruturas expostas e deslocamentos.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 22/12 12h09",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5386&longitude=-47.4008&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205301-2026",
       "revision": "1",
       "title": "Chuvas intensas — alerta moderado Defesa Civil",
       "regions": [
-        "Araras"
+        "São José dos Campos",
+        "Caçapava",
+        "Taubaté",
+        "Jacareí"
       ],
       "priority": "alta",
       "change": "novo",
-      "start_at": "2026-12-22T09:06:00-03:00",
-      "end_at": "2026-12-22T12:00:00-03:00",
-      "rain": "Aviso oficial: chuva isolada com raios, sem volume informado. Open-Meteo pontual: 0,7 mm/2h 10h–12h, prob. máxima horária 67%.",
-      "wind": "Estimativa Open-Meteo: máximo sustentado 8,5 km/h às 12h.",
-      "gusts": "Estimativa Open-Meteo: máximo 23,4 km/h às 12h.",
-      "official_level": "Defesa Civil Estadual SP — alerta moderado de chuvas intensas, confirmado no painel; CAP/IDAP nº 205280/2026, janela local confirmada por reprodução pública; não é previsão de chuva forte contínua.",
-      "impact": "Acompanhar deslocamentos e atividades externas devido a chuva isolada e descargas elétricas; seguir orientações locais.",
+      "start_at": "2026-12-22T11:52:00-03:00",
+      "end_at": "2026-12-22T14:00:00-03:00",
+      "rain": "Aviso: chuva com raios e vento, volume não informado. Open-Meteo, por ponto municipal: 12h–14h (2h): São José dos Campos 1,0 mm (87%), Caçapava 1,6 mm (100%), Taubaté 2,9 mm (66%), Jacareí 1,5 mm (97%). Probabilidades máximas horárias.",
+      "wind": "Open-Meteo: faixa das máximas sustentadas nos pontos durante a janela amostrada: 6,1–11,9 km/h.",
+      "gusts": "Open-Meteo: faixa das máximas de rajadas nos pontos durante a janela amostrada: 25,9–29,2 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205301/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
       "sources": [
         {
-          "label": "Defesa Civil SP — painel 22/12 09h21; alerta emitido 09h06 local",
+          "label": "IDAP — aviso 205301/2026 reproduzido indiretamente 22/12",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial indisponível nesta consulta",
           "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
         },
         {
-          "label": "Open-Meteo — consulta 22/12 10h10",
-          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.3572&longitude=-47.3842&hourly=precipitation%2Cprecipitation_probability%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+          "label": "Open-Meteo — consulta 22/12 12h09–12h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.2237,-23.1008,-23.0264,-23.3053&longitude=-45.9009,-45.7066,-45.5553,-45.9658&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205296-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Taquarituba",
+        "Itaí",
+        "Taguaí",
+        "Paranapanema"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T11:43:00-03:00",
+      "end_at": "2026-12-22T15:00:00-03:00",
+      "rain": "Aviso: chuva com raios e vento, volume não informado. Open-Meteo, por ponto municipal: 12h–15h (3h): Taquarituba 0,6 mm (77%), Itaí 4,7 mm (76%), Taguaí 0,4 mm (51%), Paranapanema 0,9 mm (65%). Probabilidades máximas horárias.",
+      "wind": "Open-Meteo: faixa das máximas sustentadas nos pontos durante a janela amostrada: 5,9–9,1 km/h.",
+      "gusts": "Open-Meteo: faixa das máximas de rajadas nos pontos durante a janela amostrada: 21,2–29,9 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205296/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205296/2026 reproduzido indiretamente 22/12",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial indisponível nesta consulta",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 12h09–12h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.5339,-23.4211,-23.4511,-23.3862&longitude=-49.2444,-49.0928,-49.4028,-48.7214&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205294-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Rio Claro",
+        "Limeira",
+        "Piracicaba"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T11:37:00-03:00",
+      "end_at": "2026-12-22T15:00:00-03:00",
+      "rain": "Aviso: chuva com raios e vento, volume não informado. Open-Meteo, por ponto municipal: 12h–15h (3h): Rio Claro 4,4 mm (92%), Limeira 2,2 mm (92%), Piracicaba 0,8 mm (84%). Probabilidades máximas horárias.",
+      "wind": "Open-Meteo: faixa das máximas sustentadas nos pontos durante a janela amostrada: 4,1–6,6 km/h.",
+      "gusts": "Open-Meteo: faixa das máximas de rajadas nos pontos durante a janela amostrada: 22,7–33,8 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205294/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205294/2026 reproduzido indiretamente 22/12",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial indisponível nesta consulta",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 12h09–12h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.4114,-22.5647,-22.7253&longitude=-47.5619,-47.4017,-47.6492&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205292-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Rancharia",
+        "Quatá",
+        "Paraguaçu Paulista"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T11:23:00-03:00",
+      "end_at": "2026-12-22T14:15:00-03:00",
+      "rain": "Aviso: chuva com raios e vento, volume não informado. Open-Meteo, por ponto municipal: 12h–14h (2h; últimos 15 min do alerta não estimados separadamente): Rancharia 0,0 mm (43%), Quatá 0,0 mm (49%), Paraguaçu Paulista 0,6 mm (61%). Probabilidades máximas horárias.",
+      "wind": "Open-Meteo: faixa das máximas sustentadas nos pontos durante a janela amostrada: 5,3–7,5 km/h.",
+      "gusts": "Open-Meteo: faixa das máximas de rajadas nos pontos durante a janela amostrada: 20,2–20,9 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205292/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205292/2026 reproduzido indiretamente 22/12",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial indisponível nesta consulta",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 12h09–12h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.2292,-22.2475,-22.4114&longitude=-50.8931,-50.6983,-50.5756&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "defesacivil-sp-205291-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — alerta moderado Defesa Civil",
+      "regions": [
+        "Piracaia",
+        "Igaratá"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-22T11:01:00-03:00",
+      "end_at": "2026-12-22T19:30:00-03:00",
+      "rain": "Aviso: chuva com raios e vento, volume não informado. Open-Meteo, por ponto municipal: 12h–19h (7h; últimos 30 min do alerta não estimados separadamente): Piracaia 4,5 mm (100%), Igaratá 1,3 mm (95%). Probabilidades máximas horárias.",
+      "wind": "Open-Meteo: faixa das máximas sustentadas nos pontos durante a janela amostrada: 11,4–12,9 km/h.",
+      "gusts": "Open-Meteo: faixa das máximas de rajadas nos pontos durante a janela amostrada: 29,5–31,7 km/h.",
+      "official_level": "Defesa Civil Estadual SP — moderado, chuvas intensas, nº 205291/2026 conforme reprodução CAP/IDAP pública; painel direto indisponível. Estimativa Open-Meteo pontual distinta do aviso.",
+      "impact": "Acompanhar deslocamentos e atividades externas, atenção a raios e ventos; seguir Defesa Civil local.",
+      "sources": [
+        {
+          "label": "IDAP — aviso 205291/2026 reproduzido indiretamente 22/12",
+          "url": "https://idap.mdr.gov.br/#/home/inicio"
+        },
+        {
+          "label": "Defesa Civil SP — painel oficial indisponível nesta consulta",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas"
+        },
+        {
+          "label": "Open-Meteo — consulta 22/12 12h09–12h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.0539,-23.2042&longitude=-46.3583,-46.1564&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     }
