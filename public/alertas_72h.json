@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T16:13:10-03:00",
+  "checked_at": "2026-12-23T18:11:50-03:00",
   "status": "partial",
-  "coverage_note": "Comparação com boletim comum 23/12 12h11. Fonte primária IDAP/CAP (https://idapfile.mdr.gov.br/idap/api/rss/cap) HTTP 200, feed atualizado 23/12 16h07min57s; 18 avisos da Defesa Civil Estadual de São Paulo vigentes (9 Extreme, 9 Moderate), 16 no recorte interior (7 extremos, 9 moderados; excluídos 205505 e 205517 na RMSP). Alertas novos após 12h11; em Guareí e Ribeirão Preto, alerta extremo posterior a moderado, sem cancelamento explícito do moderado, polígonos potencialmente sobrepostos. Nomes/regiões extraídos do texto oficial, vizinhos não individualizados, areaDesc genérico SÃO PAULO/SP, polígonos disponíveis mas sem cruzamento com limites municipais. Não há quantificação de mm, vento ou rajadas nos CAP. Painel estadual direto excedeu tempo limite; feed federal oficial com mensagens estaduais e reproduções Trânsito Agora corroboram. INMET API oficial recuperada HTTP 200 às 16h09 (https://apiprevmet3.inmet.gov.br/avisos/ativos): confirma 56821, 56811 e 56815, respectivamente 301, 278, 428 municípios paulistas, listas idênticas às anteriormente reproduzidas; mesmos graus e vigências, inclui litoral/RMSP. O aviso 56822/28951.2 de 23–24/12 segue ausente da lista ativa, mas CAP oficial individual https://apiprevmet3.inmet.gov.br/avisos/rss/56822 responde HTTP 200, status Actual, msgType Update, vigência 23–24/12, sem mensagem de cancelamento; mantido cautelarmente e divergência explicitada. Onda de calor 56826 fora do escopo. Cemaden painel oficial wsAlertas2 atualizado 16h09 com lista vazia, antes 4050 São José dos Campos movimentos de massa moderado; saída da lista confirmada, sem informação de encerramento/cancelamento formal. Boletim diário 23/12 03h24 mantém risco geológico moderado na região intermediária São José dos Campos. Open-Meteo API 16h10–16h12 em 63 pontos municipais aproximados (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu, Mendonça, Ibirá, Potirendaba, São Manuel, Atibaia, Nazaré Paulista, São João da Boa Vista, Águas da Prata, Leme, Matão, Tabatinga, Pradópolis, Torrinha, São Pedro, Rio Claro, Campos do Jordão, Santa Bárbara d'Oeste, Pilar do Sul, Guareí, Americana, Limeira, Monte Mor, Santo Antônio de Posse, Caconde, Divinolândia), 72 intervalos horários 23/12 16h–26/12 16h, horário-final. Máximo móvel 4,7 mm/24h em Ribeirão Branco (25/12 16h–26/12 16h), máximo 3,7 mm/1h até 26/12 15h, 4,8 mm/72h no ponto; nenhum ponto atinge faixas pluviométricas dos avisos. Campinas 0,2 mm/72h, 0,0 mm entre 16–23h hoje, probabilidade horária máxima 38% nesse intervalo e rajada máxima 32,4 km/h em 26/12 14h. Nos pontos de Monte Mor, Santa Bárbara d'Oeste, Araraquara, Guareí, Pilar do Sul e Santo Antônio de Posse, modelo prevê 0,0 mm/7h entre 16–23h de 23/12, máximas probabilidades respectivamente 17, 18, 22, 48, 25, 23%; Ribeirão Preto 0,1 mm/7h e máx 31%. Divergência forte com risco localizado observado/alertado; modelo não invalida aviso de curto prazo, não é observação. Campos do Jordão 47,9/48,2 km/h às 10/11h 26/12 mantidos; Barretos 18,7 km/h às 17h 25/12 mantidos. Novas janelas no horizonte 26/12 15h–16h: Presidente Prudente 46,4 km/h e Itapeva 45,7 km/h de rajadas às 16h; acompanhamento operacional estimado de vento, não severidade oficial, sem comparação da mesma hora no boletim anterior. Emissão do modelo não informada. Cobertura parcial pela falha no painel estadual, discrepância de listagem do INMET e impossibilidade de individualizar vizinhos no IDAP.",
+  "coverage_note": "Comparação com boletim comum 23/12 16h13. IDAP/CAP oficial HTTP 200, atualizado 23/12 18h06min59s: 26 avisos estaduais SP no feed, 17 no recorte interior (8 extremos, 9 moderados); os 16 previamente registrados permanecem vigentes e inalterados; novo extremo 205534/2026 São José dos Campos e Jacareí, emissão 17h04, até 23h30. Outros novos avisos extremos da RMSP (205522, 205524, 205525, 205527, 205531, 205533, 205535) excluídos do recorte interior, incluindo Santa Isabel, no limite regional; os 205505 e 205517 já excluídos. Área CAP genérica SÃO PAULO/SP; nomes no texto oficial, vizinhos sem identificação nominal, polígonos não cruzados com limites municipais. Sem quantificação de precipitação, vento ou rajadas em CAP. Painel estadual direto excedeu tempo de acesso; feed federal oficial reúne mensagens estaduais. INMET API direta 18h09 HTTP 200 confirma 56821, 56811, 56815 (301, 278, 428 municípios SP), mesmos horários, intensidade e contagens. 56822/28951.2 não aparece na lista ativa, mas CAP individual consultado novamente HTTP 200; nenhuma mensagem de cancelamento confirmada, preservado cautelarmente. Onda de calor fora do escopo. Cemaden wsAlertas2 18h09 lista vazia; risco geológico moderado da região intermediária de São José dos Campos em boletim de 23/12 permanece até fim do dia. NOVO boletim de 24/12 publicado 23/12 16h02: risco hidrológico MODERADO nas regiões intermediárias Campinas, São José dos Campos e São Paulo, decorrente de pancadas isoladas rápidas de média/forte intensidade, risco de enxurradas/alagamentos e extravasamento de pequenos cursos d'água; sem cenário geológico significativo para 24/12, não cancelamento do boletim de 23/12. Open-Meteo direto 18h09–18h11 em 65 pontos municipais aproximados (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu, Mendonça, Ibirá, Potirendaba, São Manuel, Atibaia, Nazaré Paulista, São João da Boa Vista, Águas da Prata, Leme, Matão, Tabatinga, Pradópolis, Torrinha, São Pedro, Rio Claro, Campos do Jordão, Santa Bárbara d'Oeste, Pilar do Sul, Guareí, Americana, Limeira, Monte Mor, Santo Antônio de Posse, Caconde, Divinolândia, Jacareí e Santa Isabel), 72 intervalos 23/12 18h–26/12 18h, horário-final. Máximo 12,8 mm/72h Paraguaçu Paulista; 12,2 mm/24h Potirendaba (24/12 15h–25/12 15h), máximo 9,0 mm/1h Potirendaba até 24/12 19h (13% probabilidade horária), ainda abaixo do critério mínimo 20–30 mm/h ou até 50 mm/dia dos avisos. Barretos 10,1 mm/24h até 24/12 19h, Paraguaçu Paulista 11,7 mm/24h até 26/12 18h; aumento de volumes em relação à rodada prévia, sem classificação de chuva forte pelo critério do aviso. Campinas 0,5 mm/72h, máxima de 0,3 mm/24h até 26/12 16h, probabilidade horária máxima 27%, vento sustentado máximo 12,1 km/h e rajadas 35,3 km/h em 26/12 14h. São José dos Campos 3,2 mm/72h, máximo 2,9 mm/24h até 24/12 19h; Jacareí 3,2 mm/72h e 0 mm 18h–23h de 23/12 (probabilidade máxima 14%); não exclui tempestades localizadas alertadas pelo IDAP. Novas janelas de rajadas estimadas: Mendonça 51,5 km/h 24/12 19h (aumento frente ao máximo 31,3 km/h anterior no horizonte), Araçatuba 45,0 km/h 24/12 21h; Assis 58,3, Maracaí 51,8, Palmital 49,7 km/h 26/12 17h; Marília 61,2, Ipaussu 48,2, Piraju 46,4, Cerqueira César 46,1, Avaré 45,0 km/h 26/12 18h. São horas que entraram no horizonte, não comparações da mesma hora. Presidente Prudente 50,8 km/h vs 46,4 às 16h de 26/12 (aumento 4,4 km/h, variação pequena isoladamente); Itapeva 41,8 vs 45,7 às 16h, pico atual 44,6 às 14h, sem agravamento; Campos do Jordão 45,0/46,4 vs 47,9/48,2 às 10/11h; Barretos 27,7 vs 18,7 às 17h 25/12, ainda inferior a 51,8 inicial; sem mudança material de nível operacional. Estimativas de rajada ≥45 km/h de interesse para estruturas expostas, limiar operacional não oficial. Não confundir rajadas modeladas com ventos sem tipo dos avisos INMET. Emissão do modelo não informada. Cobertura parcial por painel estadual indisponível, divergência 56822 e vizinhos sem identificação.",
   "alerts": [
     {
       "id": "dcsp-idap-205473-2026",
@@ -12,17 +12,17 @@
         "Guareí"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T12:29:55-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva forte na região de Guareí. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205473/2026, emissão 12:29 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205473/2026, emissão 12:29 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -39,17 +39,17 @@
         "Araraquara"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T14:18:42-03:00",
       "end_at": "2026-12-23T22:30:00-03:00",
       "rain": "Chuva isolada em Araraquara. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205490/2026, emissão 14:18 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205490/2026, emissão 14:18 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -66,17 +66,17 @@
         "Pilar do Sul"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T14:35:39-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva forte na região de Pilar do Sul. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205496/2026, emissão 14:35 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205496/2026, emissão 14:35 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -93,17 +93,17 @@
         "Santa Bárbara d'Oeste"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T14:50:51-03:00",
       "end_at": "2026-12-23T22:30:00-03:00",
       "rain": "Chuva persistente em Santa Bárbara d'Oeste. Tem raios e vento. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205499/2026, emissão 14:50 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205499/2026, emissão 14:50 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -120,17 +120,17 @@
         "Monte Mor"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:19:24-03:00",
       "end_at": "2026-12-23T19:50:00-03:00",
       "rain": "Chuva na região de Monte Mor. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205504/2026, emissão 15:19 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205504/2026, emissão 15:19 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -147,17 +147,17 @@
         "Santo Antônio de Posse"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:55:29-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva forte na região de Santo Antônio de Posse. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205520/2026, emissão 15:55 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205520/2026, emissão 15:55 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -174,22 +174,46 @@
         "Ribeirão Preto"
       ],
       "priority": "critica",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:58:29-03:00",
       "end_at": "2026-12-23T19:50:00-03:00",
       "rain": "Chuva forte na região de Ribeirão Preto. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205521/2026, emissão 15:58 de 23/12; feed oficial atualizado 16h07. Orientação oficial: buscar abrigo seguro.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível extremo, nº 205521/2026, emissão 15:58 de 23/12; feed oficial atualizado 18h06. Orientação oficial: buscar abrigo seguro.",
       "impact": "Risco imediato ou iminente de tempestade localizada; avaliar suspensão de deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
           "label": "Defesa Civil SP",
           "url": "https://www.defesacivil.sp.gov.br/"
+        }
+      ]
+    },
+    {
+      "id": "dcsp-idap-205534-2026",
+      "revision": "1",
+      "title": "Chuvas intensas — extremo Defesa Civil SP",
+      "regions": [
+        "São José dos Campos",
+        "Jacareí"
+      ],
+      "priority": "critica",
+      "change": "novo",
+      "start_at": "2026-12-23T17:04:30-03:00",
+      "end_at": "2026-12-23T23:30:00-03:00",
+      "rain": "Chuva se espalhando entre São José dos Campos e Jacareí, com raios, vento e possibilidade de granizo. Municípios vizinhos não individualizados. Sem mm quantificados.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Defesa Civil SP — CAP/IDAP extremo nº 205534/2026, emissão 23/12 17h04; feed atualizado 18h06. Buscar abrigo seguro.",
+      "impact": "Risco de tempestade localizada; rever deslocamentos e atividades externas, buscar abrigo seguro e seguir orientações oficiais.",
+      "sources": [
+        {
+          "label": "Defesa Civil — IDAP CAP oficial atualizado 23/12 18h06",
+          "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         }
       ]
     },
@@ -507,11 +531,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56821, 301 municípios paulistas confirmados em API oficial 23/12 16h09; lista, vigência e intensidade inalteradas.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56821, 301 municípios paulistas confirmados em API oficial 23/12 18h09; lista, vigência e intensidade inalteradas.",
       "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET — aviso 56821 (API oficial consultada 23/12 16h09)",
+          "label": "INMET — aviso 56821 (API oficial consultada 23/12 18h09)",
           "url": "https://avisos.inmet.gov.br/56821"
         },
         {
@@ -811,11 +835,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56811, 278 municípios paulistas confirmados em API oficial 23/12 16h09; lista, vigência e intensidade inalteradas.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56811, 278 municípios paulistas confirmados em API oficial 23/12 18h09; lista, vigência e intensidade inalteradas.",
       "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET — aviso 56811 (API oficial consultada 23/12 16h09)",
+          "label": "INMET — aviso 56811 (API oficial consultada 23/12 18h09)",
           "url": "https://avisos.inmet.gov.br/56811"
         },
         {
@@ -1265,11 +1289,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56815, 428 municípios paulistas confirmados em API oficial 23/12 16h09; lista, vigência e intensidade inalteradas.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso nº 56815, 428 municípios paulistas confirmados em API oficial 23/12 18h09; lista, vigência e intensidade inalteradas.",
       "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET — aviso 56815 (API oficial consultada 23/12 16h09)",
+          "label": "INMET — aviso 56815 (API oficial consultada 23/12 18h09)",
           "url": "https://avisos.inmet.gov.br/56815"
         },
         {
@@ -1321,11 +1345,11 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), CAP oficial 28951.2/56822 consultado 16h09 mantém vigência 23–24/12, porém ausente da lista ativa; sem mensagem explícita de cancelamento. Preservado cautelarmente.",
+      "official_level": "INMET — amarelo (Perigo Potencial), CAP oficial 28951.2/56822 consultado 18h09 mantém vigência 23–24/12, porém ausente da lista ativa; sem mensagem explícita de cancelamento. Preservado cautelarmente.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET CAP 56822 — consulta 23/12 16h10",
+          "label": "INMET CAP 56822 — consulta 23/12 18h09",
           "url": "https://apiprevmet3.inmet.gov.br/avisos/rss/56822"
         },
         {
@@ -1342,17 +1366,17 @@
         "Rio Claro"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T12:12:52-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva se espalhando pela região de Rio Claro. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205465/2026, emissão 12:12 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205465/2026, emissão 12:12 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1369,17 +1393,17 @@
         "Guareí"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T12:18:13-03:00",
       "end_at": "2026-12-23T19:50:00-03:00",
       "rain": "Chuva se espalhando pela região de Guareí. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205469/2026, emissão 12:18 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205469/2026, emissão 12:18 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1397,17 +1421,17 @@
         "Limeira"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T13:06:13-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva se espalhando pela região de Piracicaba e Limeira. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205478/2026, emissão 13:06 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205478/2026, emissão 13:06 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1424,17 +1448,17 @@
         "Americana"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T14:24:35-03:00",
       "end_at": "2026-12-23T19:30:00-03:00",
       "rain": "Chuva se espalhando pela região de Americana. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205494/2026, emissão 14:24 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205494/2026, emissão 14:24 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1451,17 +1475,17 @@
         "Serra da Mantiqueira (região)"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T14:38:48-03:00",
       "end_at": "2026-12-23T22:30:00-03:00",
       "rain": "Chuva se espalhando pela Serra da Mantiqueira. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205497/2026, emissão 14:38 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205497/2026, emissão 14:38 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1478,17 +1502,17 @@
         "São Carlos"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:34:16-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva na região de São Carlos. Tem raios e vento. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205509/2026, emissão 15:34 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205509/2026, emissão 15:34 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1505,17 +1529,17 @@
         "Franca"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:37:33-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva forte se espalhando na região de Franca. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205511/2026, emissão 15:37 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205511/2026, emissão 15:37 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1533,17 +1557,17 @@
         "Divinolândia"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:42:30-03:00",
       "end_at": "2026-12-23T22:50:00-03:00",
       "rain": "Chuva forte se espalhando pela região de Caconde e Divinolândia. Tem raios e vento. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205513/2026, emissão 15:42 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205513/2026, emissão 15:42 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
@@ -1560,22 +1584,46 @@
         "Ribeirão Preto"
       ],
       "priority": "alta",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-23T15:44:48-03:00",
       "end_at": "2026-12-23T23:30:00-03:00",
       "rain": "Chuva forte na região de Ribeirão Preto. Tem raios, vento e condição para granizo. Atinge municípios vizinhos não individualizados. Sem volume quantificado no aviso.",
       "wind": "",
       "gusts": "",
-      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205514/2026, emissão 15:44 de 23/12; feed oficial atualizado 16h07. Orientação oficial: atenção nas próximas horas.",
+      "official_level": "Defesa Civil Estadual de São Paulo — CAP/IDAP nível moderado, nº 205514/2026, emissão 15:44 de 23/12; feed oficial atualizado 18h06. Orientação oficial: atenção nas próximas horas.",
       "impact": "Monitorar acessos, risco de alagamentos, descargas elétricas e estruturas expostas; seguir orientações oficiais.",
       "sources": [
         {
-          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 16h07",
+          "label": "Defesa Civil — feed CAP/IDAP oficial atualizado 23/12 18h06",
           "url": "https://idapfile.mdr.gov.br/idap/api/rss/cap"
         },
         {
           "label": "Defesa Civil SP",
           "url": "https://www.defesacivil.sp.gov.br/"
+        }
+      ]
+    },
+    {
+      "id": "cemaden-20261224-hidrologico-sp",
+      "revision": "1",
+      "title": "Risco hidrológico moderado — Cemaden",
+      "regions": [
+        "Região Geográfica Intermediária de Campinas",
+        "Região Geográfica Intermediária de São José dos Campos"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-24T00:00:00-03:00",
+      "end_at": "2026-12-24T23:59:00-03:00",
+      "rain": "Pancadas isoladas, rápidas, moderadas ou fortes; sem mm quantificados no boletim diário.",
+      "wind": "",
+      "gusts": "",
+      "official_level": "Cemaden — previsão oficial de risco hidrológico MODERADO para 24/12, publicada 23/12 16h02; também inclui região intermediária de São Paulo, fora do recorte interior.",
+      "impact": "Possibilidade de enxurradas, alagamentos em baixadas e extravasamento de cursos d'água pequenos; monitorar acessos.",
+      "sources": [
+        {
+          "label": "Cemaden — publicado 23/12 16h02",
+          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/24-12-2026-previsao-de-riscos-geo-hidrologicos"
         }
       ]
     },
@@ -1590,14 +1638,14 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-26T09:00:00-03:00",
       "end_at": "2026-12-26T11:00:00-03:00",
-      "rain": "0,0 mm/1h até 10h (0% prob. horária).",
-      "wind": "Sustentado 16,8 km/h às 10h e 16,5 km/h às 11h.",
-      "gusts": "47,9 km/h às 10h, 48,2 km/h às 11h de 26/12; mesma intensidade, prolongamento de uma hora no horizonte.",
-      "official_level": "Estimativa Open-Meteo (não aviso oficial); sem alteração material.",
+      "rain": "0 mm/1h até 11:00 (probabilidade 0%).",
+      "wind": "Sustentado 15,7 km/h às 10h e 16,2 km/h às 11h.",
+      "gusts": "45,0 km/h às 10h e 46,4 km/h às 11h de 26/12.",
+      "official_level": "Estimativa Open-Meteo (não aviso oficial); atualização quantitativa sem alteração material de prioridade.",
       "impact": "Atenção a estruturas expostas e atividades externas.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 23/12 16h10",
+          "label": "Open-Meteo — consulta 23/12 18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.739&longitude=-45.591&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -1613,14 +1661,14 @@
       "change": "em acompanhamento",
       "start_at": "2026-12-25T16:00:00-03:00",
       "end_at": "2026-12-25T17:00:00-03:00",
-      "rain": "0,0 mm/1h até 17h (35% prob. horária).",
-      "wind": "Sustentado 5,9 km/h às 17h.",
-      "gusts": "18,7 km/h às 17h de 25/12, redução anterior mantida frente a 51,8 km/h.",
-      "official_level": "Estimativa Open-Meteo, redução anterior mantida; sem alteração material adicional.",
+      "rain": "0 mm/1h até 17:00 (probabilidade 35%).",
+      "wind": "Sustentado 10,8 km/h às 17:00.",
+      "gusts": "27,7 km/h às 17:00; pico na janela de 72h 33,5 km/h em 26/12 14:00.",
+      "official_level": "Estimativa Open-Meteo (não aviso oficial); atualização quantitativa sem alteração material de prioridade.",
       "impact": "Menor estimativa de vento na janela anterior; manter acompanhamento e orientações oficiais.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 23/12 16h10",
+          "label": "Open-Meteo — consulta 23/12 18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5572&longitude=-48.5678&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -1633,17 +1681,17 @@
         "Presidente Prudente"
       ],
       "priority": "atencao",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-26T15:00:00-03:00",
       "end_at": "2026-12-26T16:00:00-03:00",
-      "rain": "0,3 mm/1h até 16h (probabilidade 39%).",
-      "wind": "Sustentado 10,8 km/h às 16h.",
-      "gusts": "46,4 km/h às 16h.",
-      "official_level": "Estimativa Open-Meteo, atenção operacional por vento (não aviso oficial); nova janela no horizonte, sem comparação da mesma hora.",
+      "rain": "1,1 mm/1h até 16:00 (probabilidade 39%).",
+      "wind": "Sustentado 16,4 km/h às 16:00.",
+      "gusts": "50,8 km/h às 16:00; pico na janela de 72h 50,8 km/h em 26/12 16:00.",
+      "official_level": "Estimativa Open-Meteo (não aviso oficial); atualização quantitativa sem alteração material de prioridade.",
       "impact": "Monitorar atividades externas e estruturas expostas.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 23/12 16h10",
+          "label": "Open-Meteo — consulta 23/12 18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.12&longitude=-51.39&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -1656,18 +1704,248 @@
         "Itapeva"
       ],
       "priority": "atencao",
-      "change": "novo",
+      "change": "em acompanhamento",
       "start_at": "2026-12-26T15:00:00-03:00",
       "end_at": "2026-12-26T16:00:00-03:00",
-      "rain": "1,2 mm/1h até 16h (probabilidade 59%).",
-      "wind": "Sustentado 2,9 km/h às 16h.",
-      "gusts": "45,7 km/h às 16h.",
-      "official_level": "Estimativa Open-Meteo, atenção operacional por vento (não aviso oficial); nova janela no horizonte, sem comparação da mesma hora.",
+      "rain": "0,3 mm/1h até 16:00 (probabilidade 59%).",
+      "wind": "Sustentado 7,6 km/h às 16:00.",
+      "gusts": "41,8 km/h às 16:00; pico na janela de 72h 44,6 km/h em 26/12 14:00.",
+      "official_level": "Estimativa Open-Meteo (não aviso oficial); atualização quantitativa sem alteração material de prioridade.",
       "impact": "Monitorar atividades externas e estruturas expostas.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 23/12 16h10",
+          "label": "Open-Meteo — consulta 23/12 18h10",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.98&longitude=-48.88&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261224-rajadas-mendonca",
+      "revision": "1",
+      "title": "Rajadas estimadas — Mendonça",
+      "regions": [
+        "Mendonça"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-24T18:00:00-03:00",
+      "end_at": "2026-12-24T19:00:00-03:00",
+      "rain": "2 mm/1h até 19:00 (probabilidade 9%).",
+      "wind": "Sustentado 22,6 km/h às 19:00.",
+      "gusts": "51,5 km/h às 19:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.17&longitude=-49.58&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261224-rajadas-aracatuba",
+      "revision": "1",
+      "title": "Rajadas estimadas — Araçatuba",
+      "regions": [
+        "Araçatuba"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-24T20:00:00-03:00",
+      "end_at": "2026-12-24T21:00:00-03:00",
+      "rain": "0 mm/1h até 21:00 (probabilidade 2%).",
+      "wind": "Sustentado 16,1 km/h às 21:00.",
+      "gusts": "45 km/h às 21:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-21.21&longitude=-50.43&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-assis",
+      "revision": "1",
+      "title": "Rajadas estimadas — Assis",
+      "regions": [
+        "Assis"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T16:00:00-03:00",
+      "end_at": "2026-12-26T17:00:00-03:00",
+      "rain": "1,1 mm/1h até 17:00 (probabilidade 69%).",
+      "wind": "Sustentado 6,3 km/h às 17:00.",
+      "gusts": "58,3 km/h às 17:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.66&longitude=-50.42&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-maracai",
+      "revision": "1",
+      "title": "Rajadas estimadas — Maracaí",
+      "regions": [
+        "Maracaí"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T16:00:00-03:00",
+      "end_at": "2026-12-26T17:00:00-03:00",
+      "rain": "4,6 mm/1h até 17:00 (probabilidade 67%).",
+      "wind": "Sustentado 4 km/h às 17:00.",
+      "gusts": "51,8 km/h às 17:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.61&longitude=-50.67&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-palmital",
+      "revision": "1",
+      "title": "Rajadas estimadas — Palmital",
+      "regions": [
+        "Palmital"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T16:00:00-03:00",
+      "end_at": "2026-12-26T17:00:00-03:00",
+      "rain": "1,5 mm/1h até 17:00 (probabilidade 64%).",
+      "wind": "Sustentado 10,5 km/h às 17:00.",
+      "gusts": "49,7 km/h às 17:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.79&longitude=-50.22&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-marilia",
+      "revision": "1",
+      "title": "Rajadas estimadas — Marília",
+      "regions": [
+        "Marília"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T17:00:00-03:00",
+      "end_at": "2026-12-26T18:00:00-03:00",
+      "rain": "0,9 mm/1h até 18:00 (probabilidade 71%).",
+      "wind": "Sustentado 13,2 km/h às 18:00.",
+      "gusts": "61,2 km/h às 18:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.21&longitude=-49.95&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-ipaussu",
+      "revision": "1",
+      "title": "Rajadas estimadas — Ipaussu",
+      "regions": [
+        "Ipaussu"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T17:00:00-03:00",
+      "end_at": "2026-12-26T18:00:00-03:00",
+      "rain": "0,7 mm/1h até 18:00 (probabilidade 53%).",
+      "wind": "Sustentado 7,3 km/h às 18:00.",
+      "gusts": "48,2 km/h às 18:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.05&longitude=-49.62&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-piraju",
+      "revision": "1",
+      "title": "Rajadas estimadas — Piraju",
+      "regions": [
+        "Piraju"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T17:00:00-03:00",
+      "end_at": "2026-12-26T18:00:00-03:00",
+      "rain": "1,3 mm/1h até 18:00 (probabilidade 53%).",
+      "wind": "Sustentado 3,9 km/h às 18:00.",
+      "gusts": "46,4 km/h às 18:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.19&longitude=-49.38&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-cerqueira-cesar",
+      "revision": "1",
+      "title": "Rajadas estimadas — Cerqueira César",
+      "regions": [
+        "Cerqueira César"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T17:00:00-03:00",
+      "end_at": "2026-12-26T18:00:00-03:00",
+      "rain": "0,4 mm/1h até 18:00 (probabilidade 55%).",
+      "wind": "Sustentado 18,1 km/h às 18:00.",
+      "gusts": "46,1 km/h às 18:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.04&longitude=-49.17&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-avare",
+      "revision": "1",
+      "title": "Rajadas estimadas — Avaré",
+      "regions": [
+        "Avaré"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T17:00:00-03:00",
+      "end_at": "2026-12-26T18:00:00-03:00",
+      "rain": "2 mm/1h até 18:00 (probabilidade 57%).",
+      "wind": "Sustentado 25,1 km/h às 18:00.",
+      "gusts": "45 km/h às 18:00.",
+      "official_level": "Estimativa Open-Meteo — atenção operacional por vento, não aviso oficial; janela nova de acompanhamento ou elevação do pico no horizonte.",
+      "impact": "Avaliar atividades externas e condições de estruturas expostas; seguir alertas oficiais.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 18h10",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-23.1&longitude=-48.93&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
     }
