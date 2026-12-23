@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T07:11:20-03:00",
+  "checked_at": "2026-12-23T10:12:01-03:00",
   "status": "partial",
-  "coverage_note": "Comparação boletim comum 22/12 18h10. Open-Meteo direto em 23/12 07h09, 54 pontos (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu, Mendonça, Ibirá, Potirendaba, São Manuel, Atibaia, Nazaré Paulista, São João da Boa Vista, Águas da Prata, Leme, Matão, Tabatinga, Pradópolis, Torrinha, São Pedro, Rio Claro, Campos do Jordão), 72 intervalos horários completos de 23/12 07h a 26/12 07h, precipitação horário-final. Maior acumulado móvel 2,8 mm/24h Potirendaba 24/12 18h–25/12 18h; maior 1,8 mm/1h Potirendaba até 25/12 17h. Não atingidos critérios pluviométricos INMET nos pontos; emissão do modelo não informada. Campinas 0,2 mm/72h, 0,1 mm/17h até 24h de 23/12, prob máx 47%, sustentado máximo 6,6 km/h, rajada 23 km/h. Defesa Civil Campinas painel direto atualizado 22/12 12h13: 0 mm dia 23, 1 mm dia 24, 2 mm dia 25, 2 mm dia 26; mapa indisponível. Barretos 25/12 às 17h: redução de rajada 51,8 para 25,9 km/h, máxima do horizonte 36,4 km/h 23/12 às 18h. INMET API HTTP 503, espelho Trânsito Agora 23/12 06h48 (https://transitoagora.com.br/alertas-defesa-civil/sao-paulo) mantém aviso 28951/56807 amarelo 23/12 00h–24/12 23h59, 217 municípios e recortes regionais previamente identificados; lista municipal completa ainda não validada. Defesa Civil painel direto HTTP 200 às 07h10 (https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas), boletins exibidos com vigência encerrada até 02h no próprio painel; Uapé (https://recebiumalerta.uape.com.br/sp) e Trânsito Agora 06h48 sem alerta vigente na leitura. Avisos anteriores expirados naturalmente, não cancelados; alerta severo Campinas emitido 22/12 20h45, expirado 23h40, e outros ocorridos durante a noite já expirados, não publicados na lista vigente. Cemaden previsão oficial 23/12 publicada 22/12 16h03, atualizada 16h04, conteúdo indexado (direto HTTP 503): risco geológico moderado região intermediária São José dos Campos mantido. Painel municipal oficial https://painelalertas.cemaden.gov.br/wsAlertas2 atualizado 23/12 07h10 (10h10 UTC) confirma novos alertas hidrológicos moderados ativos nº 4065 São José dos Campos, emitido 22/12 19h36, e nº 4066 Campos do Jordão, emitido 22/12 20h42; ambos sem horário final informado, não se inventou end_at, registrados aqui e notificados. São José dos Campos nº 4050 movimentos de massa moderado permanece ativo; Piracicaba nº anterior não aparece no painel aberto, encerramento/cancelamento não explicitado. Previsão pontual 23/12 07h–24h: São José dos Campos 0,1 mm/17h, prob máx 55%, sustentado 8,1 km/h, rajada 25,6 km/h; Campos do Jordão 0,6 mm/17h, prob máx 98%, sustentado 11,3 km/h, rajada 33,8 km/h. Riscos hidrológicos podem decorrer de acumulados prévios, não desconsiderar por baixa previsão. Cobertura parcial.",
+  "coverage_note": "Comparação boletim comum 23/12 07h11. Open-Meteo direto 10h09 em 54 pontos (Campinas, Itapetininga, Piracicaba, Sorocaba, Bauru, Avaré, Ribeirão Preto, Araraquara, São José do Rio Preto, Araçatuba, Presidente Prudente, Marília, Assis, Itapeva, Franca, Barretos, São José dos Campos, Taubaté, Registro, Botucatu, Jundiaí, São Carlos, Araras, Piracaia, Igaratá, Cruzeiro, Cachoeira Paulista, Porto Ferreira, Pirassununga, Luís Antônio, Palmital, Maracaí, Paraguaçu Paulista, Ribeirão Branco, Itaberá, Piraju, Cerqueira César, Ipaussu, Mendonça, Ibirá, Potirendaba, São Manuel, Atibaia, Nazaré Paulista, São João da Boa Vista, Águas da Prata, Leme, Matão, Tabatinga, Pradópolis, Torrinha, São Pedro, Rio Claro, Campos do Jordão), 72 intervalos horários de 23/12 10h–26/12 10h, horário-final. Máximo móvel 3,0 mm/24h Campos do Jordão, 24/12 17h–25/12 17h; máximo horário nos pontos 1,0 mm/1h Campos do Jordão até 25/12 12h. Campinas 0,4 mm/72h, 0,3 mm/14h até 24h 23/12, prob máx 18%, sustentado máx 7,1 km/h, rajada 23,8 km/h. Defesa Civil previsão Campinas direta 08h53: 1 mm dia 23, 0 mm dia 24, 1 mm dia 25, 2 mm dia 26; mapa indisponível. Barretos 25/12 17h rajada 18,7 vs 25,9 km/h, redução anterior mantida, sem alteração adicional material; Campos do Jordão 47,9 km/h 26/12 10h, nova janela no horizonte (anterior encerrava 07h), não agravamento comprovado na mesma hora. Modelo não atinge critérios pluviométricos dos avisos; emissão não informada; temporais locais podem divergir. INMET API e páginas HTTP 503; reprodução Trânsito Agora (https://transitoagora.com.br/alertas-defesa-civil/sao-paulo) 10h05, HTML identifica aviso 56822 com 217 municípios em 23–24/12 (mesma janela e nível anterior 56807/28951), novo 56821 23/12 09h–23h59 301 municípios, 56811 25/12 00h–23h59 278 municípios, 56815 26/12 00h–23h59 428 municípios. Todos amarelos; contagens não somadas, não se presume abrangência municipal específica ou expansão nominal. ClimaBR leitura 06h13 lista recortes de 23–24/12 já registrados; novos recortes indisponíveis. Onda de calor INMET 56816 vermelha 23–28/12, 464 municípios paulistas na reprodução, fora escopo de chuva; contexto apenas. Defesa Civil painel direto 10h09 (atualizado 08h53) sem alertas no momento; Uapé e Trânsito Agora corroboram. Cemaden atualização 23/12 03h24 mantém risco geológico moderado região intermediária São José dos Campos; painel oficial wsAlertas2 atualizado 10h09 (13h09 UTC) mantém 4050 São José dos Campos movimentos de massa, 4054 Santo André e 4055 Mauá (fora recorte interior). Alertas hidrológicos 4065 São José dos Campos e 4066 Campos do Jordão, ativos às 07h10, não constam mais da lista oficial de abertos às 10h09; encerramento ou cancelamento formal/hora não informados, não se presume ausência de risco. Sem novos avisos municipais Cemaden. Cobertura parcial.",
   "alerts": [
+    {
+      "id": "inmet-56821-tempestade-sp",
+      "revision": "1",
+      "title": "Tempestade — amarelo INMET 23/12",
+      "regions": [
+        "Estado de São Paulo — recorte parcial de 301 municípios (nomes não validados)"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-23T09:00:00-03:00",
+      "end_at": "2026-12-23T23:59:00-03:00",
+      "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
+      "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
+      "gusts": "",
+      "official_level": "INMET — amarelo (Perigo Potencial), nº 56821 indicado em reprodução pública (23/12 10h05); 301 municípios de SP, lista nominal não verificada; acesso direto HTTP 503. Novo aviso em relação ao boletim 07h11.",
+      "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
+      "sources": [
+        {
+          "label": "INMET aviso 56821 — reprodução consultada 23/12 10h05; acesso direto indisponível",
+          "url": "https://avisos.inmet.gov.br/56821"
+        }
+      ]
+    },
+    {
+      "id": "inmet-56811-tempestade-sp",
+      "revision": "1",
+      "title": "Tempestade — amarelo INMET 25/12",
+      "regions": [
+        "Estado de São Paulo — recorte parcial de 278 municípios (nomes não validados)"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-25T00:00:00-03:00",
+      "end_at": "2026-12-25T23:59:00-03:00",
+      "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
+      "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
+      "gusts": "",
+      "official_level": "INMET — amarelo (Perigo Potencial), nº 56811 indicado em reprodução pública (23/12 10h05); 278 municípios de SP, lista nominal não verificada; acesso direto HTTP 503. Novo aviso em relação ao boletim 07h11.",
+      "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
+      "sources": [
+        {
+          "label": "INMET aviso 56811 — reprodução consultada 23/12 10h05; acesso direto indisponível",
+          "url": "https://avisos.inmet.gov.br/56811"
+        }
+      ]
+    },
+    {
+      "id": "inmet-56815-tempestade-sp",
+      "revision": "1",
+      "title": "Tempestade — amarelo INMET 26/12",
+      "regions": [
+        "Estado de São Paulo — recorte parcial de 428 municípios (nomes não validados)"
+      ],
+      "priority": "alta",
+      "change": "novo",
+      "start_at": "2026-12-26T00:00:00-03:00",
+      "end_at": "2026-12-26T23:59:00-03:00",
+      "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional do aviso, não previsão municipal); possibilidade de granizo.",
+      "wind": "Ventos de 40–60 km/h (tipo não discriminado).",
+      "gusts": "",
+      "official_level": "INMET — amarelo (Perigo Potencial), nº 56815 indicado em reprodução pública (23/12 10h05); 428 municípios de SP, lista nominal não verificada; acesso direto HTTP 503. Novo aviso em relação ao boletim 07h11.",
+      "impact": "Acompanhar tempestades localizadas, deslocamentos, drenagem e estruturas expostas.",
+      "sources": [
+        {
+          "label": "INMET aviso 56815 — reprodução consultada 23/12 10h05; acesso direto indisponível",
+          "url": "https://avisos.inmet.gov.br/56815"
+        }
+      ]
+    },
+    {
+      "id": "openmeteo-20261226-rajadas-campos-do-jordao",
+      "revision": "1",
+      "title": "Rajadas — Campos do Jordão",
+      "regions": [
+        "Campos do Jordão"
+      ],
+      "priority": "atencao",
+      "change": "novo",
+      "start_at": "2026-12-26T09:00:00-03:00",
+      "end_at": "2026-12-26T10:00:00-03:00",
+      "rain": "0,0 mm/1h até 10h (0% prob. horária).",
+      "wind": "Sustentado 16,8 km/h às 10h.",
+      "gusts": "47,9 km/h às 10h; nova janela no horizonte de 72h.",
+      "official_level": "Estimativa Open-Meteo (não aviso oficial); nova janela, não comparação da mesma hora da rodada anterior.",
+      "impact": "Atenção a estruturas expostas e atividades externas.",
+      "sources": [
+        {
+          "label": "Open-Meteo — consulta 23/12 10h09",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.739&longitude=-45.591&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
+        }
+      ]
+    },
     {
       "id": "cemaden-20261223-geologico-sp",
       "revision": "1",
@@ -18,12 +110,12 @@
       "rain": "Pancadas rápidas e potencialmente fortes, somadas a acumulados recentes; sem volume quantificado no boletim.",
       "wind": "",
       "gusts": "",
-      "official_level": "Cemaden — previsão oficial de risco geológico moderado para 23/12; publicada 22/12 16h03, atualizada 16h04. Boletim diário sem hora específica.",
+      "official_level": "Cemaden — previsão oficial de risco geológico moderado para 23/12, atualização de madrugada publicada 03h24, mesmos recortes e nível.",
       "impact": "Possibilidade de deslizamentos pontuais em encostas e taludes suscetíveis; monitorar acessos e áreas vulneráveis.",
       "sources": [
         {
-          "label": "Cemaden — boletim 23/12, atualizado 22/12 16h04",
-          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/23-12-2026-previsao-de-riscos-geo-hidrologicos"
+          "label": "Cemaden — boletim atualizado 23/12 03h24",
+          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/23-12-2026-previsao-de-riscos-geo-hidrologicos-1"
         }
       ]
     },
@@ -35,17 +127,17 @@
         "Barretos"
       ],
       "priority": "atencao",
-      "change": "reduzido",
+      "change": "em acompanhamento",
       "start_at": "2026-12-25T16:00:00-03:00",
       "end_at": "2026-12-25T17:00:00-03:00",
-      "rain": "0,3 mm/1h até 17h (40% prob. horária).",
-      "wind": "Sustentado 1,5 km/h às 17h.",
-      "gusts": "25,9 km/h às 17h (antes 51,8 km/h). Máxima das próximas 72h: 36,4 km/h em 23/12 às 18h.",
-      "official_level": "Estimativa Open-Meteo, redução material da rajada na janela anterior; não aviso oficial nem cancelamento.",
+      "rain": "0,0 mm/1h até 17h (52% prob. horária).",
+      "wind": "Sustentado 5,9 km/h às 17h.",
+      "gusts": "18,7 km/h às 17h (antes 25,9 km/h, já reduzida frente a 51,8); máxima 72h 33,1 km/h em 23/12 às 18h.",
+      "official_level": "Estimativa Open-Meteo, redução anterior mantida; sem alteração material adicional.",
       "impact": "Menor estimativa de vento na janela anterior; manter acompanhamento e orientações oficiais.",
       "sources": [
         {
-          "label": "Open-Meteo — consulta 23/12 07h09",
+          "label": "Open-Meteo — consulta 23/12 10h09",
           "url": "https://api.open-meteo.com/v1/forecast?latitude=-20.5572&longitude=-48.5678&hourly=precipitation,precipitation_probability,wind_speed_10m,wind_gusts_10m&timezone=America%2FSao_Paulo&forecast_days=4"
         }
       ]
@@ -70,15 +162,15 @@
       "rain": "20–30 mm em 1h ou até 50 mm/dia (faixa regional oficial, não previsão individual); possibilidade de granizo.",
       "wind": "Ventos de 40–60 km/h (tipo não discriminado no aviso).",
       "gusts": "",
-      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28951/56807 reproduzido 23/12 06h48; 217 municípios paulistas informados; recortes regionais reproduzidos, abrangência municipal não integralmente verificada. Sem alteração material frente a 22/12 18h11.",
+      "official_level": "INMET — amarelo (Perigo Potencial), aviso 28951/56807 anteriormente reproduzido; mesma janela, intensidade e 217 municípios paulistas na reprodução atual, identificador 56822 no HTML de 23/12 10h05. Recortes regionais previamente identificados, relação municipal completa não validada. Sem alteração material.",
       "impact": "Acompanhar tempestades localizadas e condições de deslocamento, drenagem e estruturas expostas.",
       "sources": [
         {
-          "label": "INMET aviso 28951 — reprodução consultada 23/12 06h48",
-          "url": "https://alertas2.inmet.gov.br/28951"
+          "label": "INMET — aviso 56822 identificado na reprodução de 23/12 10h05 (acesso direto indisponível)",
+          "url": "https://avisos.inmet.gov.br/56822"
         },
         {
-          "label": "INMET — identificador correspondente indexado",
+          "label": "INMET — aviso 56807, recorte anterior indexado",
           "url": "https://avisos.inmet.gov.br/56807"
         }
       ]
